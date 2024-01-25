@@ -18,3 +18,8 @@ Zur Untersuchung unterschiedlicher Einflussfaktoren auf den QALY werden Subgrupp
    Patienten mit Brustkrebs, die mindestens eine Chemotherapie erhalten haben vs. Patienten mit Brustkrebs, die KEINE Chemotherapie erhalten haben
 6. Subgruppe sonstige Begleitmedikation
    Patienten mit Brustkrebs, die eine nicht-Krebs-bedingte Begleitmedikation erhalten haben vs. Patienten mit Brustkrebs, die KEINE nicht-Krebs-bedingte Begleitmedikation erhalten haben.
+
+## Studienziele
+### Primäres Studienziel
+
+### Sekundäre Studienziele
