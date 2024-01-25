@@ -3,7 +3,7 @@
 |          | Übersicht |
 | ---      | ---       |
 | Projektname  | DMA2024TeamB | 
-| Projekttitel | _Comming soon_ |
+| Projekttitel | _PRECISE-BC: Probing QALY Changes in Breast Cancer with and without Comorbidities_ |
 | Projektbeschreibung | _Dieses Projekt untersucht …. in Patientinnen mit Brustkrebs unter Nutzung eines synthetisch hergestellten Datensatz (LINK FORSCHUNGSFRAGE)_
 | Projektlaufzeit | 15.01.2024 / .. |
 | Projektrahmen | Projektarbeit im Modul Datenmanagement und Archivierung im Umfeld der Forschung (BIDS-Masterstudiengang) |
