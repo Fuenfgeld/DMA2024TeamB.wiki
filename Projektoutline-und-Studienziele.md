@@ -23,3 +23,31 @@ Zur Untersuchung unterschiedlicher Einflussfaktoren auf den QALY werden Subgrupp
 ### Primäres Studienziel
 
 ### Sekundäre Studienziele
+
+1. Altersbedingte QALY-Analyse:
+  
+   1.1 Vergleich der QALY-Werte zwischen Patienten unter 70 Jahren und Patienten ab 70 Jahren nach der Brustkresbdiagnose.
+   
+   1.2 Analyse von altersspezifischen EInflüssen auf die QALY-Veränderung nach der Diagnose.
+
+2. Ethnisch-bedingte QALY Analyse:
+   
+   2.1 Vergleich der QALY-Werte zwischen hispanischen und nicht-hispanischen Patienten mit Brustkrebs.
+   
+   2.2 Analyse von möglichen ethnischen Einflussfaktoren auf die Veränderungen der QALY nach der Diagnose.
+
+3. Geschlechtsspezifische QALY-Analyse:
+   3.1 Vergleich der QALY-Werte zwischen weiblichen und männlichen Patienten mit Brustkrebs.
+   3.2 Analyse möglicher geschlechtsspezifischer Unterschiede in den QALY-Veränderungen nach der Diagnose.
+
+4. Einfluss von Chemotherapie auf QALY:
+
+   4.1  Vergleich der QALY-Werte zwischen Patienten mit Brustkrebs, die mindestens eine Chemotherapie erhalten haben, im Vergleich zu denen, die keine Chemotherapie erhalten haben
+
+   4.2 Analyse der QALY-Veränderungen bei Patienten mit Brustkrebs, die mindestens eine Chemotherapie erhalten haben, im Vergleich zu denen, die keine Chemotherapie erhalten haben.
+
+5. Einfluss nicht-Krebs-bedingter Begleitmedikationen auf QALY:
+
+   5.1 Vergleich der QALY-Werte zwischen Patienten mit Brustkrebs, die nicht-Krebs-bedingte Begleitmedikationen erhalten haben, und solchen, die keine solchen Medikationen erhalten haben.
+       
+   5.2 Analyse des möglichen Einflusses nicht-Krebs-bedingter Medikamente auf die QALY-Veränderungen.
