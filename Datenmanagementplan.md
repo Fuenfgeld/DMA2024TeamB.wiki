@@ -4,7 +4,7 @@
 | ---      | ---       |
 | Projektname  | DMA2024TeamB | 
 | Projekttitel | _PRECISE-BC: Probing QALY Changes in Breast Cancer with and without Comorbidities_ |
-| Projektbeschreibung | Retrospektive Studie, die sich der umfassenden Analyse der Auswirkungen von Brustkrebs widmet unter Nutzung eines synthetisch hergestellten Datensatz. [Projekoutlines](https://github.com/Fuenfgeld/DMA2024TeamB/wiki/Projektoutline-und-Studienziele)|
+| Projektbeschreibung | Retrospektive Studie, die sich der umfassenden Analyse der Auswirkungen von Brustkrebs widmet, unter Nutzung eines synthetisch hergestellten Datensatz. [Projekoutlines](https://github.com/Fuenfgeld/DMA2024TeamB/wiki/Projektoutline-und-Studienziele)|
 | Projektlaufzeit | 15.01.2024 / .. |
 | Projektrahmen | Projektarbeit im Modul Datenmanagement und Archivierung im Umfeld der Forschung (BIDS-Masterstudiengang) |
 | Finanzierung | Eigenfinanzierung | 
