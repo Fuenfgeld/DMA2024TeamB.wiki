@@ -90,6 +90,9 @@ e. **Einfluss nicht-Krebs-bedingter Begleitmedikationen auf QALY:**
      - `d_Diagnosis`
      - `d_Medication` (enthält Informationen zu nicht-Krebs-bedingten Begleitmedikationen)
 
+## Star Schema des Data Warehouses
+
+
 
 
 # Transformation in Mapping Tabellen
