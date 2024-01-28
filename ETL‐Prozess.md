@@ -39,7 +39,15 @@ In unserem Fall, bei der Analyse von QALY-Werten nach Brustkrebsdiagnosen und de
 
 Um die Studienziele zu erreichen, sollen die folgenden Fact- und Dimensionstabellen verwendet werden:
 
-Um die Studienziele zu erreichen, könnten die folgenden Fact- und Dimensionstabellen in der SQL-Datenbank basierend auf dem Synthea-Datensatz "Breast Cancer" verwendet werden:
+
+```mermaid
+flowchart TB
+    B(d_Patient) --- A[F_BreastCancerQALY]
+    C(d_Diagnosis) --- A
+    D(d_Comorbidity) --- A
+    A --- E(d_Treatment)
+    A ---F(d_Medication)
+```
 
 **Primäres Studienziel - Analyse des Einflusses von Komorbiditäten auf den QALY-Wert nach Brustkrebsdiagnose und dessen Veränderung:**
 - *Fact-Tabelle:* `F_BreastCancerQALY`
@@ -54,21 +62,19 @@ a. **Altersbedingte QALY-Analyse:**
    - *Dimensionstabellen:*
      - `d_Patient`
      - `d_Diagnosis`
-     - `d_AgeGroup` (separate Tabelle für Altersgruppen sein)
+     - `d_AgeGroup` (separate Tabelle für Altersgruppen)
 
 b. **Ethnisch-bedingte QALY Analyse:**
    - *Fact-Tabelle:* `F_BreastCancerQALY`
    - *Dimensionstabellen:*
-     - `d_Patient`
+     - `d_Patient` (Enthält Ethnizität)
      - `d_Diagnosis`
-     - `d_Ethnicity`
 
 c. **Geschlechtsspezifische QALY-Analyse:**
    - *Fact-Tabelle:* `F_BreastCancerQALY`
    - *Dimensionstabellen:*
-     - `d_Patient`
+     - `d_Patient` (Enthält Geschlecht)
      - `d_Diagnosis`
-     - `d_Gender`
 
 d. **Einfluss von Chemotherapie auf QALY:**
    - *Fact-Tabelle:* `F_BreastCancerQALY`
