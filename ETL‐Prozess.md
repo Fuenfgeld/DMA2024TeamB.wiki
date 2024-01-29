@@ -92,7 +92,7 @@ e. **Einfluss nicht-Krebs-bedingter Begleitmedikationen auf QALY:**
 
 ## Star Schema des Data Warehouses
 
-
+![Shema Data Warehouse](https://ibb.co/PDJBYvp)
 
 
 # Transformation in Mapping Tabellen
