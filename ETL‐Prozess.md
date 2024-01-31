@@ -24,7 +24,7 @@ Bestandteile eines ETL-Star-Schemas:
 
 **Fact-Tabelle:**
 
-Enthält die Fakten oder numerischen Messungen, die analysiert werden sollen (z.B., QALY-Werte nach Brustkrebsdiagnose und deren Veränderungen) und verwendet Fremdschlüssel, um mit den Dimensionstabellen verbunden zu werden.
+Enthält die Fakten oder numerischen Messungen, die analysiert werden sollen (z.B., QoL-Werte nach Brustkrebsdiagnose) und verwendet Fremdschlüssel, um mit den Dimensionstabellen verbunden zu werden.
 
 **Dimensionstabellen:**
 
@@ -33,7 +33,7 @@ Jede Dimensionstabelle repräsentiert eine beschreibende Dimension (z.B., Patien
 
 **Begründung für die Wahl des Schemas:**
 
-In unserem Fall, bei der Analyse von QALY-Werten nach Brustkrebsdiagnosen und deren Veränderungen unter und nach Therapie, bietet das _Star_-Schema eine geeignete Struktur, um relevante Dimensionen (wie Patientenmerkmale, Diagnosedetails und Behandlungsdaten) mit den Hauptfakten zu verbinden. Diese Struktur erleichtert die Analyse verschiedener Einflussfaktoren auf die QALY-Werte und ermöglicht eine fundierte Erkenntnisgewinnung.
+In unserem Fall, bei der Analyse von QoL-Werten verschiedener Subgruppen, bietet das _Star_-Schema eine geeignete Struktur, um relevante Dimensionen (wie Patientenmerkmale, Diagnosedetails und Behandlungsdaten) mit den Hauptfakten zu verbinden. Diese Struktur erleichtert die Analyse verschiedener Einflussfaktoren auf die QoL-Werte und ermöglicht eine fundierte Erkenntnisgewinnung.
 
 ## ETL-Schema von PRECISE-BC
 
@@ -42,58 +42,53 @@ Um die Studienziele zu erreichen, sollen die folgenden Fact- und Dimensionstabel
 
 ```mermaid
 flowchart TB
-    B(d_Patient) --- A[F_BreastCancerQALY]
-    C(d_Diagnosis) --- A
+    B(d_Patient) --- A[F_BreastCancerQoL]
+    C(d_Agegroups) --- A
     D(d_Comorbidity) --- A
-    A --- E(d_Treatment)
+    A --- E(d_Cancertherapy)
     A ---F(d_Medication)
 ```
 
-**Primäres Studienziel - Analyse des Einflusses von Komorbiditäten auf den QALY-Wert nach Brustkrebsdiagnose und dessen Veränderung:**
-- *Fact-Tabelle:* `F_BreastCancerQALY`
+**Primäres Studienziel - Analyse des Einflusses von Komorbiditäten auf den QoL-Wert nach Brustkrebsdiagnose:**
+- *Fact-Tabelle:* `F_BreastCancerQoL`
 - *Dimensionstabellen:*
   - `d_Patient` (enthält demografische Informationen)
-  - `d_Diagnosis` (enthält Informationen zur Brustkrebsdiagnose)
   - `d_Comorbidity` (enthält Informationen zu Komorbiditäten)
 
 **Sekundäre Studienziele:**
-a. **Altersbedingte QALY-Analyse:**
-   - *Fact-Tabelle:* `F_BreastCancerQALY`
+a. **Altersbedingte QoL-Analyse:**
+   - *Fact-Tabelle:* `F_BreastCancerQoL`
    - *Dimensionstabellen:*
      - `d_Patient`
-     - `d_Diagnosis`
      - `d_AgeGroup` (separate Tabelle für Altersgruppen)
 
-b. **Ethnisch-bedingte QALY Analyse:**
-   - *Fact-Tabelle:* `F_BreastCancerQALY`
+b. **Ethnisch-bedingte QoL Analyse:**
+   - *Fact-Tabelle:* `F_BreastCancerQoL`
    - *Dimensionstabellen:*
      - `d_Patient` (Enthält Ethnizität)
-     - `d_Diagnosis`
 
-c. **Geschlechtsspezifische QALY-Analyse:**
-   - *Fact-Tabelle:* `F_BreastCancerQALY`
+c. **Geschlechtsspezifische QoL-Analyse:**
+   - *Fact-Tabelle:* `F_BreastCancerQoL`
    - *Dimensionstabellen:*
      - `d_Patient` (Enthält Geschlecht)
-     - `d_Diagnosis`
 
-d. **Einfluss von Chemotherapie auf QALY:**
-   - *Fact-Tabelle:* `F_BreastCancerQALY`
+d. **Einfluss von Chemotherapie auf QoL:**
+   - *Fact-Tabelle:* `F_BreastCancerQoL`
    - *Dimensionstabellen:*
      - `d_Patient`
-     - `d_Diagnosis`
-     - `d_Treatment` (enthält Informationen zur Chemotherapie)
+     - `d_Cancertherapy` (enthält Informationen zur Krebstherapie)
 
-e. **Einfluss nicht-Krebs-bedingter Begleitmedikationen auf QALY:**
-   - *Fact-Tabelle:* `F_BreastCancerQALY`
+e. **Einfluss nicht-Krebs-bedingter Begleitmedikationen auf QoL:**
+   - *Fact-Tabelle:* `F_BreastCancerQoL`
    - *Dimensionstabellen:*
      - `d_Patient`
-     - `d_Diagnosis`
      - `d_Medication` (enthält Informationen zu nicht-Krebs-bedingten Begleitmedikationen)
+
 
 ## Star Schema des Data Warehouses
 
-![Shema Data Warehouse](https://ibb.co/PDJBYvp)
 
+![DataWarehouse_Schema_V4_20240131](https://github.com/Fuenfgeld/DMA2024TeamB/assets/156616648/3e24378d-d6a5-4681-bf1c-55231a43bbfc)
 
 # Transformation in Mapping
 
