@@ -14,7 +14,7 @@ Die folgenden Tabellen dienen als Orientierung für die statistische Analyse und
 
 ### Tabelle 1. Patienten Charakteristika
 
-| Patientenmerkmal          | Subkategorie       | Beschreibung                           |
+| Patientenmerkmal          | Subkategorie       | N (%) / Mittelwert (STABW)                           |
 |---------------------------|--------------------|-----------------------------------------|
 | Alter bei Diagnose        | 20-29              |                     |
 |                           | 30-39              |                                         |
@@ -23,11 +23,9 @@ Die folgenden Tabellen dienen als Orientierung für die statistische Analyse und
 |                           | 60-69              |                                         |
 |                           | >=70               |                                         |
 |                           | Mittelwert (STABW)  |                      |
-|                           | Median (IQR)        |                                         |
 |                           | Range (min, max)    |                                         |
 |                           | Fehlend            |                                         |
 | Alter beim Studieneinschluss | Mittelwert (STABW)  |                     |
-|                           | Median (IQR)        |                                         |
 |                           | Range (min, max)    |                                         |
 |                           | Fehlend            |                                         |
 | Ethnizität                | Nicht-Hispanisch    |                                         |
@@ -41,6 +39,17 @@ Die folgenden Tabellen dienen als Orientierung für die statistische Analyse und
 |                           | 1                  |                                         |
 |                           | 2                  |                                         |
 |                           | 3 oder mehr         |                                         |
+|HER2 positive              |       |                                         |
+|HR positive                |       |                                         |
+|Tumor Stage                |  1     |                                         |
+|                           |  2     |                                         |
+|                           |  3     |                                         |
+|                           |  Fehlend     |                                         |
+|Nodal Status               |  N0     |                                         |
+|                           |  N1     |                                         |
+|                           |  N2     |                                         |
+|                           |  N3     |                                         |
+|                           |  Fehlend     |                                         |
 | Chemotherapie erhalten    | Ja                 |                                         |
 |                           | Nein               |                                         |
 | Andere Krebstherapie erhalten | Ja              |                                         |
@@ -52,7 +61,7 @@ Die folgenden Tabellen dienen als Orientierung für die statistische Analyse und
 
 ### Tabelle 2. Patientencharakteristika nach dem Komorbiditäts-Status
 
-| Patientenmerkmal          | Subkategorie       | Subgruppe mit Komorbidität | Subgruppe ohne Komorbidität |
+| Patientenmerkmal          | Subkategorie       | Subgruppe mit Komorbidität (N (%) / MW +/- STABW) | Subgruppe ohne Komorbidität (N (%) / MW +/- STABW) |
 |---------------------------|--------------------|-----------------------------|-----------------------------|
 | Alter bei Diagnose        | 20-29              |                             |                             |
 |                           | 30-39              |                             |                             |
@@ -61,11 +70,9 @@ Die folgenden Tabellen dienen als Orientierung für die statistische Analyse und
 |                           | 60-69              |                             |                             |
 |                           | >=70               |                             |                             |
 |                           | Mittelwert (STABW)  |                             |                             |
-|                           | Median (IQR)        |                             |                             |
 |                           | Range (min, max)    |                             |                             |
 |                           | Fehlend            |                             |                             |
 | Alter beim Studieneinschluss | Mittelwert (STABW)  |                             |                             |
-|                           | Median (IQR)        |                             |                             |
 |                           | Range (min, max)    |                             |                             |
 |                           | Fehlend            |                             |                             |
 | Ethnizität                | Nicht-Hispanisch    |                             |                             |
@@ -78,6 +85,16 @@ Die folgenden Tabellen dienen als Orientierung für die statistische Analyse und
 |                           | 1                  |                             |                             |
 |                           | 2                  |                             |                             |
 |                           | 3 oder mehr         |                             |                             |
+|HER2 positive              |       |                                         |
+|HR positive                |       |                                         |
+|Tumor Stage                |  1     |                                         |
+|                           |  2     |                                         |
+|                           |  3     |                                         |
+|                           |  Fehlend     |                                         |
+|Nodal Status               |  N0     |                                         |
+|                           |  N1     |                                         |
+|                           |  N2     |                                         |
+|                           |  N3     |                                         |
 | Chemotherapie erhalten    | Ja                 |                             |                             |
 |                           | Nein               |                             |                             |
 | Andere Krebstherapie erhalten | Ja              |                             |                             |
@@ -92,6 +109,7 @@ Die folgenden Tabellen dienen als Orientierung für die statistische Analyse und
 |  | Mittelwert (QoL) ± STABW | Mittelwert (QoL) ± STABW | T-Tests/Mann-Whitney U-Tests |
 | QoL (erster nach Diagnose) |  |  | |
 | QoL (letzter dokumentierter) |  |  | |
+| QoL (Diff) |  |  | |
 
 ### Tabelle 4: Altersbedingte QoL-Analyse
 
@@ -100,6 +118,7 @@ Die folgenden Tabellen dienen als Orientierung für die statistische Analyse und
 |                    | Mittelwert (QoL) ± STABW | Mittelwert (QoL) ± STABW | T-Tests/Mann-Whitney U-Tests |
 | QoL (erster nach Diagnose) |  |  | |
 | QoL (letzter dokumentierter) |  |  | |
+| QoL (Diff) |  |  | |
 
 ### Tabelle 5: Ethnisch-bedingte QoL-Analyse
 
@@ -108,6 +127,7 @@ Die folgenden Tabellen dienen als Orientierung für die statistische Analyse und
 |  | Mittelwert (QoL, hispanisch) ± STABW | Mittelwert (QoL) ± STABW | T-Tests/Mann-Whitney U-Tests |
 | QoL (erster nach Diagnose) |  |  | |
 | QoL (letzter dokumentierter) |  |  | |
+| QoL (Diff) |  |  | |
 
 ### Tabelle 6: Geschlechtsspezifische QoL-Analyse
 
@@ -116,6 +136,7 @@ Die folgenden Tabellen dienen als Orientierung für die statistische Analyse und
 |              | Mittelwert (QoL) ± STABW | Mittelwert (QoL) ± STABW | T-Tests/Mann-Whitney U-Tests |
 | QoL (erster nach Diagnose) |  |  | |
 | QoL (letzter dokumentierter) |  |  | |
+| QoL (Diff) |  |  | |
 
 ### Tabelle 7: Einfluss von Chemotherapie auf QoL
 
@@ -124,16 +145,27 @@ Die folgenden Tabellen dienen als Orientierung für die statistische Analyse und
 |            | Mittelwert (QoL) ± STABW | Mittelwert (QoL) ± STABW |T-Tests/Mann-Whitney U-Tests |
 | QoL (erster nach Diagnose) |  |  | |
 | QoL (letzter dokumentierter) |  |  | |
+| QoL (Diff) |  |  | |
+
+### Tabelle 8: Einfluss von zielgerichteten Therapie auf QoL
+
+| Vergleichsgruppen                       | mit zielger. Therapie | ohne zielger. Therapie | p-Wert |
+|-----------------------------------------|------------------------------------|--------------------------------------|-----------------------------------------|
+|            | Mittelwert (QoL) ± STABW | Mittelwert (QoL) ± STABW |T-Tests/Mann-Whitney U-Tests |
+| QoL (erster nach Diagnose) |  |  | |
+| QoL (letzter dokumentierter) |  |  | |
+| QoL (Diff) |  |  | |
  
-### Tabelle 8: Einfluss nicht-Krebs-bedingter Medikamente auf QoL
+### Tabelle 9: Einfluss nicht-Krebs-bedingter Medikamente auf QoL
 
 | Vergleichsgruppen                                       | mit Med | ohne Med| p-Wert|
 |--------------------------------------------------------|-----------------------------------|-------------------------------------|-----------------------------------------|
 |           | Mittelwert (QoL) ± STABW | Mittelwert (QoL) ± STABW | T-Tests/Mann-Whitney U-Tests |
 | QoL (erster nach Diagnose) |  |  | |
 | QoL (letzter dokumentierter) |  |  | |
+| QoL (Diff) |  |  | |
 
-### Tabelle 9: Komorbiditäten
+### Tabelle 10: Komorbiditäten
 
 | Komorbiditäten     | N (%)                 |    
 |--------------------------------------------------------|-----------------------------------|
@@ -145,7 +177,7 @@ Die folgenden Tabellen dienen als Orientierung für die statistische Analyse und
 |    Myocardial Infarction                       |        |   
 |    History of myocardial infarction (situation)  |        |    
 
-### Tabelle 10: Chemotherapien
+### Tabelle 11: Chemotherapien
 
 | Chemotherapien     | N (%)                 |    
 |--------------------------------------------------------|-----------------------------------|
@@ -154,7 +186,7 @@ Die folgenden Tabellen dienen als Orientierung für die statistische Analyse und
 |    Paclitaxel                       |        |     
 
 
-### Tabelle 11: Zielgerichtete Tumortherapien
+### Tabelle 12: Zielgerichtete Tumortherapien
 
 | Therapie     | N (%)                 |    
 |--------------------------------------------------------|-----------------------------------|
@@ -165,7 +197,7 @@ Die folgenden Tabellen dienen als Orientierung für die statistische Analyse und
 |    Abemaciclib (CDK4/6 inhibitor) / Verzenio                       |        |  
 
 
-### Tabelle 12: Sonstige Medikation
+### Tabelle 13: Sonstige Medikation
 
 | Sonstige Medikation         | N (%) |
 |-----------------------------|-------|
