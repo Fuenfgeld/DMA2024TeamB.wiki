@@ -74,7 +74,52 @@
 | Sonstige Medikation       | Ja                 |                             |                             |
 |                           | Nein               |                             |                             |
 
+### Tabelle 3: Primäres Studienziel - Einfluss von Komorbiditäten auf QoL
 
+| Vergleichsgruppen                  | mit Komorbidität| ohne Komorbidität| p-Wert |
+|------------------------------------|--------------------------------------------|----------------------------------------------|-----------------------------------------|
+|  | Mittelwert (QoL) ± STABW | Mittelwert (QoL) ± STABW | T-Tests/Mann-Whitney U-Tests |
+| QoL (erster nach Diagnose) |  |  | |
+| QoL (letzter dokumentierter) |  |  | |
 
+### Tabelle 4: Altersbedingte QoL-Analyse
+
+| Vergleichsgruppen                      | Alter < 70 | Alter >=70| p-Wert  |
+|----------------------------------------|-----------------------------|-------------------------------|-----------------------------------------|
+|                    | Mittelwert (QoL) ± STABW | Mittelwert (QoL) ± STABW | T-Tests/Mann-Whitney U-Tests |
+| QoL (erster nach Diagnose) |  |  | |
+| QoL (letzter dokumentierter) |  |  | |
+
+### Tabelle 5: Ethnisch-bedingte QoL-Analyse
+
+| Vergleichsgruppen                            | hispanisch | nicht-hispanisch | p-Wert|
+|----------------------------------------------|--------------------------------------|--------------------------------------------|-----------------------------------------|
+|  | Mittelwert (QoL, hispanisch) ± STABW | Mittelwert (QoL) ± STABW | T-Tests/Mann-Whitney U-Tests |
+| QoL (erster nach Diagnose) |  |  | |
+| QoL (letzter dokumentierter) |  |  | |
+
+### Tabelle 6: Geschlechtsspezifische QoL-Analyse
+
+| Vergleichsgruppen                            | Weiblich | Männlich | p-Wert |
+|----------------------------------------------|-----------------------------------|------------------------------------|-----------------------------------------|
+|              | Mittelwert (QoL) ± STABW | Mittelwert (QoL) ± STABW | T-Tests/Mann-Whitney U-Tests |
+| QoL (erster nach Diagnose) |  |  | |
+| QoL (letzter dokumentierter) |  |  | |
+
+### Tabelle 7: Einfluss von Chemotherapie auf QoL
+
+| Vergleichsgruppen                       | mit Chemo | ohne Chemo| p-Wert |
+|-----------------------------------------|------------------------------------|--------------------------------------|-----------------------------------------|
+|            | Mittelwert (QoL) ± STABW | Mittelwert (QoL) ± STABW |T-Tests/Mann-Whitney U-Tests |
+| QoL (erster nach Diagnose) |  |  | |
+| QoL (letzter dokumentierter) |  |  | |
+ 
+### Tabelle 8: Einfluss nicht-Krebs-bedingter Medikamente auf QoL
+
+| Vergleichsgruppen                                       | mit Med | ohne Med| p-Wert|
+|--------------------------------------------------------|-----------------------------------|-------------------------------------|-----------------------------------------|
+|           | Mittelwert (QoL) ± STABW | Mittelwert (QoL) ± STABW | T-Tests/Mann-Whitney U-Tests |
+| QoL (erster nach Diagnose) |  |  | |
+| QoL (letzter dokumentierter) |  |  | |
 
 # Abbildungen
