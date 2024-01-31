@@ -95,5 +95,6 @@ e. **Einfluss nicht-Krebs-bedingter Begleitmedikationen auf QALY:**
 ![Shema Data Warehouse](https://ibb.co/PDJBYvp)
 
 
-# Transformation in Mapping Tabellen
+# Transformation in Mapping
+
 
