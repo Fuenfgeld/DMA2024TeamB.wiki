@@ -36,6 +36,7 @@ Die folgenden Tabellen dienen als Orientierung für die statistische Analyse und
 |                           | Männlich            |                                         |
 | Marital Status            | Verheiratet         |                                         |
 |                           | Ledig              |                                         |
+|                           | Unbekannt          |                                         |
 | Anzahl Komorbiditäten     | 0                  |                                         |
 |                           | 1                  |                                         |
 |                           | 2                  |                                         |
@@ -131,5 +132,61 @@ Die folgenden Tabellen dienen als Orientierung für die statistische Analyse und
 |           | Mittelwert (QoL) ± STABW | Mittelwert (QoL) ± STABW | T-Tests/Mann-Whitney U-Tests |
 | QoL (erster nach Diagnose) |  |  | |
 | QoL (letzter dokumentierter) |  |  | |
+
+### Tabelle 9: Komorbiditäten
+
+| Komorbiditäten     | N (%)                 |    
+|--------------------------------------------------------|-----------------------------------|
+|    Coronary Heart Disease                       |        |     
+|    Atrial Fibrillation                       |        |     
+|    Cardiac Arrest                       |        |     
+|    History of cardiac arrest (situation)                       |        |     
+|    Stroke                       |        |     
+|    Myocardial Infarction                       |        |   
+|    History of myocardial infarction (situation)  |        |    
+
+### Tabelle 10: Chemotherapien
+
+| Chemotherapien     | N (%)                 |    
+|--------------------------------------------------------|-----------------------------------|
+|    Epirubicin Hydrochloride                       |        |     
+|    Cyclophosphamide                       |        |     
+|    Paclitaxel                       |        |     
+
+
+### Tabelle 11: Zielgerichtete Tumortherapien
+
+| Therapie     | N (%)                 |    
+|--------------------------------------------------------|-----------------------------------|
+|    Anastrozole (AI)                       |        |     
+|    Trastuzumab (anti-HER2 antibody)                      |        |     
+|    Palbociclib (CDK4/6 inhibitor)                       |        |   
+|    Tamoxifen (SERM)                       |        |  
+|    Abemaciclib (CDK4/6 inhibitor) / Verzenio                       |        |  
+
+
+### Tabelle 12: Sonstige Medikation
+
+| Sonstige Medikation       | N (%)                 |                                         |
+|                           |              |                                         |
+|                           |              |                                         |
+|                           |              |                                         |
+|                           |              |                                         |
+|                           |              |                                         |
+|                           |              |                                         |
+|                           |              |                                         |
+"Clopidogrel 75 MG Oral Tablet"	""	""
+"Simvastatin 20 MG Oral Tablet"	""	""
+"Amlodipine 5 MG Oral Tablet"	""	""
+"Nitroglycerin 0.4 MG/ACTUAT Mucosal Spray"	""	""
+"Warfarin Sodium 5 MG Oral Tablet"	""	""
+"Verapamil Hydrochloride 40 MG"	""	""
+"Digoxin 0.125 MG Oral Tablet"	""	""
+"1 ML Epinephrine 1 MG/ML Injection"	""	""
+"3 ML Amiodarone hydrocholoride 50 MG/ML Prefilled Syringe"	""	""
+"Atropine Sulfate 1 MG/ML Injectable Solution"	""	""
+"Alteplase 100 MG Injection"	""	""
+"Atorvastatin 80 MG Oral Tablet"	""	""
+"Captopril 25 MG Oral Tablet"	""	""
 
 # Abbildungen
