@@ -16,17 +16,17 @@ Die folgenden Tabellen dienen als Orientierung für die statistische Analyse und
 
 | Patientenmerkmal          | Subkategorie       | Beschreibung                           |
 |---------------------------|--------------------|-----------------------------------------|
-| Alter bei Diagnose        | 20-29              | (Angabe in Jahren)                      |
+| Alter bei Diagnose        | 20-29              |                     |
 |                           | 30-39              |                                         |
 |                           | 40-49              |                                         |
 |                           | 50-59              |                                         |
 |                           | 60-69              |                                         |
 |                           | >=70               |                                         |
-|                           | Mittelwert (STABW)  | (Angabe in Jahren)                      |
+|                           | Mittelwert (STABW)  |                      |
 |                           | Median (IQR)        |                                         |
 |                           | Range (min, max)    |                                         |
 |                           | Fehlend            |                                         |
-| Alter beim Studieneinschluss | Mittelwert (STABW)  | (Angabe in Jahren)                      |
+| Alter beim Studieneinschluss | Mittelwert (STABW)  |                     |
 |                           | Median (IQR)        |                                         |
 |                           | Range (min, max)    |                                         |
 |                           | Fehlend            |                                         |
