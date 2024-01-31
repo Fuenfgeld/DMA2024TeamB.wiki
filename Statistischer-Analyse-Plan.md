@@ -167,26 +167,21 @@ Die folgenden Tabellen dienen als Orientierung für die statistische Analyse und
 
 ### Tabelle 12: Sonstige Medikation
 
-| Sonstige Medikation       | N (%)                 |                                         |
-|                           |              |                                         |
-|                           |              |                                         |
-|                           |              |                                         |
-|                           |              |                                         |
-|                           |              |                                         |
-|                           |              |                                         |
-|                           |              |                                         |
-"Clopidogrel 75 MG Oral Tablet"	""	""
-"Simvastatin 20 MG Oral Tablet"	""	""
-"Amlodipine 5 MG Oral Tablet"	""	""
-"Nitroglycerin 0.4 MG/ACTUAT Mucosal Spray"	""	""
-"Warfarin Sodium 5 MG Oral Tablet"	""	""
-"Verapamil Hydrochloride 40 MG"	""	""
-"Digoxin 0.125 MG Oral Tablet"	""	""
-"1 ML Epinephrine 1 MG/ML Injection"	""	""
-"3 ML Amiodarone hydrocholoride 50 MG/ML Prefilled Syringe"	""	""
-"Atropine Sulfate 1 MG/ML Injectable Solution"	""	""
-"Alteplase 100 MG Injection"	""	""
-"Atorvastatin 80 MG Oral Tablet"	""	""
-"Captopril 25 MG Oral Tablet"	""	""
+| Sonstige Medikation         | N (%) |
+|-----------------------------|-------|
+| Clopidogrel                 |       |
+| Simvastatin                 |       |
+| Amlodipine                  |       |
+| Nitroglycerin               |       |
+| Warfarin Sodium             |       |
+| Verapamil Hydrochloride     |       |
+| Digoxin                     |       |
+| Epinephrine                 |       |
+| Amiodarone hydrocholoride   |       |
+| Alteplase                   |       |
+| Atropine Sulfate            |       |
+| Atorvastatin                |       |
+| Captopril                   |       |
+
 
 # Abbildungen
