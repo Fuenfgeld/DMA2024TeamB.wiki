@@ -10,6 +10,8 @@ Die statistische Analyse wird es ermöglichen, Forschungsfragen zu beantworten u
 
 # Tabellen
 
+Die folgenden Tabellen dienen als Orientierung für die statistische Analyse und zur Definition notwendiger Variablen, die aus dem Quelldatensatz extrahiert und ggf. transformiert werden müssen.
+
 ### Tabelle 1. Patienten Charakteristika
 
 | Patientenmerkmal          | Subkategorie       | Beschreibung                           |
