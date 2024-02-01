@@ -93,3 +93,18 @@ e. **Einfluss nicht-Krebs-bedingter Begleitmedikationen auf QoL:**
 # Transformation in Mapping
 
 
+*Fact-Tabelle:* `F_BreastCancerQoL`
+
+| Data Warehouse Variable | Ursprungsquellvariable | Bedeutung             |
+|-------------------------|------------------------|-----------------------|
+| Agre_group_diagnosis    | N/A                 | Kategorien des Alters zum Zeitpunkt der Diagnose: 1; 2; 3; 4; 0  aus d_Agegroups |
+| Comorbidity_ID          | N/A    | ID aus d_Comorbidity  |
+| Commorbidity_Yes_No     | conditions.description | YES, wenn conditions.description vorhanden und conditions.code ≠ 254837009; NO, wenn conditions.description nicht vorhanden und conditions.code ≠ 254837009 |
+| Ethnicity                    | Patients.Ethnicity                   | ...                   |
+| Gender                     | Patients.Gender                  | ...                   |
+| Cancertherapy_ID                     | N/A                    | ID aus d_Cancertherapy                  |
+| Chemotherapy YesNo                     |                     | IF Medications.Reasoncode IS 254837009 AND Medication.CODE IS  1732186   OR 1734919    OR 583214 Chemotherapy_Yes_NO IS "YES", Otherwise "NO"    |
+| Targetedtherapy YesNO                  |                     | IF Medications.Reasoncode IS 254837009 AND Medication.CODE IS  199224   OR 2119714    OR 1601380 OR  198240 OR 1946840 Targetedtherapy_Yes_NO IS "YES", Otherwise "NO"                   |
+| ...                     | ...                    | ...                   |
+| ...                     | ...                    | ...                   |
+
