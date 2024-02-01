@@ -17,6 +17,7 @@
 | Projektleiter | Maximilian Fünfgeld | 
 | Forscherin, Datenmanagerin | Martina Haberecker | 
 | Forscherin, Datenmanagerin | Hanna Hübner |
+| Forscher, Datenmanager | Moritz Milewski |
 | Forscherin, Datenmanagerin | Dorothea Lange |
 
 ## 3. Datenmanagement
@@ -25,14 +26,16 @@
 **A. Beschreibung der Forschungsdaten**
 
 Die Datengrundlage des Projekts ist einer von [Synthea](https://github.com/synthetichealth/synthea) generierter Datensatz aus synthetischen Patientendaten. Synthea ist eine Open-Source-Softwareplattform, die für die Generierung von synthetischen Patientendaten verwendet wird, um für Gesundheitsinformatik-Projekte innerhalb der Datenschutzbestimmungen realistische Szenarien zu simulieren. Der Datensatz _"Breast Cancer"_ wurde ausgewertet.
+Eine ausführliche Beschreibung des Datensatzes: [Quelldaten](https://github.com/Fuenfgeld/DMA2024TeamB/wiki/Quelldaten)
 
 **B. Datenverarbeitung und Analyse**
 
 Die Datenverarbeitung innerhalb des Projekts umfasst die folgenden Schritte:
-- Erstellung Quelldatenbank: Import der Quelldaten in eine SQLite-Datenbank 
-- ETL Prozess: Extraktion und Transformation der Daten und Import in ein Data Warehouse 
+- Erstellung Quelldatenbank: Import der [Quelldaten](https://github.com/Fuenfgeld/DMA2024TeamB/wiki/Quelldaten)
+ im [csv-Format in eine SQLite-Datenbank](https://github.com/Fuenfgeld/DMA2024TeamB/blob/main/teamb_import_csv_into_sql.ipynb)
+- Strukturiertes festlegen des [ETL Prozess](https://github.com/Fuenfgeld/DMA2024TeamB/wiki/ETL%E2%80%90Prozess): Extraktion und Transformation der Daten und [Import in ein Data Warehouse](Link folgt). 
 - Anonymisierung und Pseudonymisierung
-- Analyse der Daten 
+- Analyse der Daten: [Statistischer Analyse Plan](https://github.com/Fuenfgeld/DMA2024TeamB/wiki/Statistischer-Analyse-Plan) und Umsetzung in ein [Code](Link folgt)
 
 **C. Massnahmen zur Qualitätssicherung**
 
@@ -40,7 +43,6 @@ Die Qualität der Daten wird überprüft auf:
 - Duplikate (mehrfach vorliegende Datensätze)
 - Vollständigkeit der Daten (leere Datensätze, fehlende Werte)
 - Plausibilität
-
 
 
 ### 3.2 Datenspeicherung und Datenzugriff
