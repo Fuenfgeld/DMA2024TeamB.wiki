@@ -87,8 +87,9 @@ e. **Einfluss nicht-Krebs-bedingter Begleitmedikationen auf QoL:**
 
 ## Star Schema des Data Warehouses
 
+![DataWarehouse_Schema_V5_20250201](https://github.com/Fuenfgeld/DMA2024TeamB/assets/156616648/556fbe2b-8f9f-448d-a2cf-a74529c49073)
 
-![DataWarehouse_Schema_V4_20240131](https://github.com/Fuenfgeld/DMA2024TeamB/assets/156616648/3e24378d-d6a5-4681-bf1c-55231a43bbfc)
+
 
 # Transformation in Mapping
 
@@ -98,13 +99,16 @@ e. **Einfluss nicht-Krebs-bedingter Begleitmedikationen auf QoL:**
 | Data Warehouse Variable | Ursprungsquellvariable | Bedeutung             |
 |-------------------------|------------------------|-----------------------|
 | Agre_group_diagnosis    | N/A                 | Kategorien des Alters zum Zeitpunkt der Diagnose: 1; 2; 3; 4; 0  aus d_Agegroups |
+| Primary_Tumor_ID          | N/A    | ID aus d_Primarytumor  |
 | Comorbidity_ID          | N/A    | ID aus d_Comorbidity  |
-| Commorbidity_Yes_No     | conditions.description | YES, wenn conditions.description vorhanden und conditions.code ≠ 254837009; NO, wenn conditions.description nicht vorhanden und conditions.code ≠ 254837009 |
+| Commorbidity_Yes_No     | conditions.description | IF conditions.description IS NOT NULL AND conditions.code IS NOT 254837009 THAN Commorbidity_YESNO IS YES; IF conditions.code ≠ 254837009 AND conditions.description IS NULL THAN Commorbidity_YESNO IS NO |
 | Ethnicity                    | Patients.Ethnicity                   | ...                   |
 | Gender                     | Patients.Gender                  | ...                   |
 | Cancertherapy_ID                     | N/A                    | ID aus d_Cancertherapy                  |
-| Chemotherapy YesNo                     |                     | IF Medications.Reasoncode IS 254837009 AND Medication.CODE IS  1732186   OR 1734919    OR 583214 Chemotherapy_Yes_NO IS "YES", Otherwise "NO"    |
-| Targetedtherapy YesNO                  |                     | IF Medications.Reasoncode IS 254837009 AND Medication.CODE IS  199224   OR 2119714    OR 1601380 OR  198240 OR 1946840 Targetedtherapy_Yes_NO IS "YES", Otherwise "NO"                   |
-| ...                     | ...                    | ...                   |
-| ...                     | ...                    | ...                   |
+| Chemotherapy YesNo                     |                     | IF Medications.Reasoncode IS 254837009 AND Medication.CODE IS  1732186   OR 1734919    OR 583214 THAN Chemotherapy_Yes_NO IS "YES", Otherwise "NO"    |
+| Targetedtherapy YesNO                  |                     | IF Medications.Reasoncode IS 254837009 AND Medication.CODE IS  199224   OR 2119714    OR 1601380 OR  198240 OR 1946840 THAN Targetedtherapy_Yes_NO IS "YES", Otherwise "NO"                   |
+| Medication_ID                     | N/A                   | ID aus d_Medciations                   |
+| Medication_YesNo                   |                 | IF Medications.Reasoncode IS NOT NOT 254837009 AND Medication.CODE IS NOT NULL THAN Medication_YesNo IS "YES", Otherwise "NO"                      |
+| QoL_Value_First                   | Observations.Value                    | USE Observation.value IF Observations.CODE IS "QOLS" AND  Observations.Date IS MINIMUM                 |
+| QoL_Value_LAST                  | Observations.Value                    | USE Observation.value IF Observations.CODE IS "QOLS" AND  Observations.Date IS MAXIMUM                 |
 
