@@ -114,3 +114,14 @@ e. **Einfluss nicht-Krebs-bedingter Begleitmedikationen auf QoL:**
 | QoL_Value_First                   | Observations.Value                    | USE Observation.value IF Observations.CODE IS "QOLS" AND  Observations.Date IS MINIMUM                 |
 | QoL_Value_LAST                  | Observations.Value                    | USE Observation.value IF Observations.CODE IS "QOLS" AND  Observations.Date IS MAXIMUM                 |
 
+
+*D-Tabelle': d_Primarytumor
+| Data Warehouse Variable | Ursprungsquellvariable | Bedeutung             |
+|-------------------------|------------------------|-----------------------|
+|ID|   Encounter aus Observations  |   |
+|HER2_Status| VALUE aus Observations WHEN Code IS "85319-2"    |   |-
+|HR_Status|  VALUE aus Observations WHEN Code IS "10480-2"   |   |
+|Stage| VALUE aus Observations WHEN Code IS "21908-9"    |   |
+|Nodal_Status|  VALUE aus Observations WHEN Code IS "21906-3"   |   |
+|T_Status|  VALUE aus Observations WHEN Code IS "21905-5"   |   |
+|M_Status|  VALUE aus Observations WHEN Code IS "21907-1"   |   |
