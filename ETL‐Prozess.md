@@ -47,6 +47,7 @@ flowchart TB
     D(d_Comorbidity) --- A
     A --- E(d_Cancertherapy)
     A ---F(d_Medication)
+    A ---G(d_Primarytumor)
 ```
 
 **Primäres Studienziel - Analyse des Einflusses von Komorbiditäten auf den QoL-Wert nach Brustkrebsdiagnose:**
@@ -88,9 +89,7 @@ e. **Einfluss nicht-Krebs-bedingter Begleitmedikationen auf QoL:**
 ## Star Schema des Data Warehouses
 
 
-
-![DataWarehouse_Schema_V9_20240204](https://github.com/Fuenfgeld/DMA2024TeamB/assets/156616648/13ed5479-c19e-475e-b8e8-e521c3b55b46)
-
+![DataWarehouse_Schema_V10_20240204](https://github.com/Fuenfgeld/DMA2024TeamB/assets/156616648/eee346be-2341-474c-b61e-cb5c71ade923)
 
 
 # Transformation in Mapping
@@ -115,7 +114,7 @@ e. **Einfluss nicht-Krebs-bedingter Begleitmedikationen auf QoL:**
 | QoL_Value_LAST                  | Observations.Value                    | USE Observation.value IF Observations.CODE IS "QOLS" AND  Observations.Date IS MAXIMUM                 |
 
 
-*D-Tabelle': d_Primarytumor
+*D-Tabelle:* d_Primarytumor
 | Data Warehouse Variable | Ursprungsquellvariable | Bedeutung             |
 |-------------------------|------------------------|-----------------------|
 |ID|   Encounter aus Observations  |   |
