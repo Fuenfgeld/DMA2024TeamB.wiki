@@ -88,8 +88,8 @@ e. **Einfluss nicht-Krebs-bedingter Begleitmedikationen auf QoL:**
 ## Star Schema des Data Warehouses
 
 
-![DataWarehouse_Schema_V8_20240203](https://github.com/Fuenfgeld/DMA2024TeamB/assets/156616648/53ff5456-259a-44e0-8738-37ad55c164c1)
 
+![DataWarehouse_Schema_V9_20240204](https://github.com/Fuenfgeld/DMA2024TeamB/assets/156616648/13ed5479-c19e-475e-b8e8-e521c3b55b46)
 
 
 
