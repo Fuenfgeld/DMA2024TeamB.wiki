@@ -1,4 +1,4 @@
-###  Herzlich willkomen auf der Wiki-Seite von DMA2024TeamB!
+###  Herzlich willkommen auf der Wiki-Seite von DMA2024TeamB!
 
 ## Informationen zum Projekt
 _**PRECISE-BC: Probing QALY Changes in Breast Cancer Patients with and without Comorbidities**_ ist ein Data Management Projekt welches im Rahmen des [Online-Masters „Biomedizinische Informatik und Data Science“](https://www.master-bids.hs-mannheim.de/) der Hochschule Mannheim durchgeführt wurde. 
