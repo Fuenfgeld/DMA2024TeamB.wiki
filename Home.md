@@ -5,7 +5,7 @@ _**PRECISE-BC: Probing QALY Changes in Breast Cancer Patients with and without C
 Es beinhaltet die Datenaufbereitung und -verarbeitung sowie die Analyse von synthetischen Patietendaten die mit [Synthea TM](https://synthetichealth.github.io/synthea/) erzeugt wurden. 
 Ziel ist es eine möglichst transparente und nachvolliehbare Dokumentation zu gestalten in Erfüllung der [FAIR Prinzipien](https://doi.org/10.1038/sdata.2016.18).
 
-Insgesamt wurden alle Projektprozesse eines Datenmanagemet-Projekt simuliert und erarbeitet.
+Insgesamt wurden alle Prozesse eines Datenmanagemet-Projekt simuliert und erarbeitet.
 
 1. Erstellung der Quellendatenbank mittels Rohdaten
 2. Überführen der Daten in ein Data Warehouse
