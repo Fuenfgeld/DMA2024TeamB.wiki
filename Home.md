@@ -4,9 +4,9 @@ _**PRECISE-BC: Probing QALY Changes in Breast Cancer Patients with and without C
 Es beinhaltet die Aufbereitung und die Analyse von synthetischen Patietendaten die mit [Synthea TM](https://synthetichealth.github.io/synthea/) erzeugt wurden. 
 Die Fragestellung dieses Projektes befasst sich mit der Auswirkungen von Komorbiditäten auf die Lebensqualität von Brustkrebspatientinnen und Patienten.
 
-Insgesamt wurden alle Projektprozess eines Datenmanagemet-Projekt simuliert und erarbeitet.
+Insgesamt wurden alle Projektprozesse eines Datenmanagemet-Projekt simuliert und erarbeitet.
 
-1. Erstellung der Rohdatenbank
+1. Erstellung der Quellendatenbank mittels Rohdaten
 2. Überführen der Daten in ein Data Warehouse
 3. Analyse und Visualisierung der Daten gemäss der selbst gewählten Fragestellung
 
