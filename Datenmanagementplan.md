@@ -3,9 +3,9 @@
 |          | Übersicht |
 | ---      | ---       |
 | Projektname  | DMA2024TeamB | 
-| Projekttitel | _PRECISE-BC: Probing QALY Changes in Breast Cancer with and without Comorbidities_ |
-| Projektbeschreibung | Retrospektive Studie, die sich der umfassenden Analyse der Auswirkungen von Brustkrebs widmet, unter Nutzung eines synthetisch hergestellten Datensatz. [Projekoutlines](https://github.com/Fuenfgeld/DMA2024TeamB/wiki/Projektoutline-und-Studienziele)|
-| Projektlaufzeit | 15.01.2024 / .. |
+| Projekttitel | _PRECISE-BC: Probing QALY Changes in Breast Cancer Patients with and without Comorbidities_ |
+| Projektbeschreibung | Retrospektive Studie, die sich der umfassenden Analyse der Auswirkungen von Brustkrebs auf die QALY widmet, unter Nutzung eines synthetisch hergestellten Datensatz. -> [Projekoutlines](https://github.com/Fuenfgeld/DMA2024TeamB/wiki/Projektoutline-und-Studienziele)|
+| Projektlaufzeit | 15.01.2024 / 15.02.2024 |
 | Projektrahmen | Projektarbeit im Modul Datenmanagement und Archivierung im Umfeld der Forschung (BIDS-Masterstudiengang) |
 | Finanzierung | Eigenfinanzierung | 
 | Zuständige Ethikkommission | N/A | 
@@ -33,9 +33,9 @@ Eine ausführliche Beschreibung des Datensatzes: [Quelldaten](https://github.com
 Die Datenverarbeitung innerhalb des Projekts umfasst die folgenden Schritte:
 - Erstellung Quelldatenbank: Import der [Quelldaten](https://github.com/Fuenfgeld/DMA2024TeamB/wiki/Quelldaten)
  im [csv-Format in eine SQLite-Datenbank](https://github.com/Fuenfgeld/DMA2024TeamB/blob/main/teamb_import_csv_into_sql.ipynb)
-- Strukturiertes festlegen des [ETL Prozess](https://github.com/Fuenfgeld/DMA2024TeamB/wiki/ETL%E2%80%90Prozess): Extraktion und Transformation der Daten und [Import in ein Data Warehouse](Link folgt). 
+- Strukturiertes festlegen des [ETL Prozess](https://github.com/Fuenfgeld/DMA2024TeamB/wiki/ETL%E2%80%90Prozess): Extraktion und Transformation der Daten und [Import in ein Data Warehouse](https://github.com/Fuenfgeld/DMA2024TeamB/blob/main/Code/Datawarehouse_TeamB_V2_20240204.ipynb). 
 - Anonymisierung und Pseudonymisierung
-- Analyse der Daten: [Statistischer Analyse Plan](https://github.com/Fuenfgeld/DMA2024TeamB/wiki/Statistischer-Analyse-Plan) und Umsetzung in ein [Code](Link folgt)
+- Analyse der Daten: [Statistischer Analyse Plan](https://github.com/Fuenfgeld/DMA2024TeamB/wiki/Statistischer-Analyse-Plan) und Umsetzung in ein [Code](https://github.com/Fuenfgeld/DMA2024TeamB/blob/main/Code/EDA_template_teamb.ipynb)
 
 **C. Massnahmen zur Qualitätssicherung**
 
