@@ -1,4 +1,4 @@
-# Statistische Analyse
+# ## ### # Statistische Analyse
 
 Es werden deskriptive Statistiken angewendet, um einen ersten Überblick über die Daten zu erhalten. Es werden Mittelwerte, Standardabweichungen, Median und Interquartilsabstände für verschiedene Variablen berechnet, um zentrale Tendenzen und Streuungen zu verstehen.
 
@@ -169,13 +169,13 @@ Die folgenden Tabellen dienen als Orientierung für die statistische Analyse und
 
 | Komorbiditäten     | N (%)                 |    
 |--------------------------------------------------------|-----------------------------------|
-|    Coronary Heart Disease                       |        |     
-|    Atrial Fibrillation                       |        |     
-|    Cardiac Arrest                       |        |     
-|    History of cardiac arrest (situation)                       |        |     
-|    Stroke                       |        |     
-|    Myocardial Infarction                       |        |   
-|    History of myocardial infarction (situation)  |        |    
+|    Coronary Heart Disease                       |     0   |     
+|    Atrial Fibrillation                       |     3   |     
+|    Cardiac Arrest                       |     0   |     
+|    History of cardiac arrest (situation)                       |     0   |     
+|    Stroke                       |     2   |     
+|    Myocardial Infarction                       |     0   |   
+|    History of myocardial infarction (situation)  |    0    |    
 
 ### Tabelle 11: Chemotherapien
 
