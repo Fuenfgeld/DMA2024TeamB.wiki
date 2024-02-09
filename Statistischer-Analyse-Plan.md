@@ -201,19 +201,19 @@ Die folgenden Tabellen dienen als Orientierung für die statistische Analyse und
 
 | Sonstige Medikation         | N (%) |
 |-----------------------------|-------|
-| Clopidogrel                 |       |
-| Simvastatin                 |       |
-| Amlodipine                  |       |
-| Nitroglycerin               |       |
-| Warfarin Sodium             |       |
-| Verapamil Hydrochloride     |       |
-| Digoxin                     |       |
-| Epinephrine                 |       |
-| Amiodarone hydrocholoride   |       |
-| Alteplase                   |       |
-| Atropine Sulfate            |       |
-| Atorvastatin                |       |
-| Captopril                   |       |
+| Clopidogrel                 |    0 (0)   |
+| Simvastatin                 |    0 (0)   |
+| Amlodipine                  |    0 (0)   |
+| Nitroglycerin               |    0 (0)   |
+| Warfarin Sodium             |    0 (0)   |
+| Verapamil Hydrochloride     |    0 (0)   |
+| Digoxin                     |    0 (0)   |
+| Epinephrine                 |    0 (0)   |
+| Amiodarone hydrocholoride   |    0 (0)   |
+| Alteplase                   |    0 (0)   |
+| Atropine Sulfate            |    0 (0)   |
+| Atorvastatin                |    0 (0)   |
+| Captopril                   |    0 (0)   |
 
 
 # Abbildungen
