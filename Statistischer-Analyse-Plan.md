@@ -181,9 +181,9 @@ Die folgenden Tabellen dienen als Orientierung für die statistische Analyse und
 
 | Chemotherapien     | N (%)                 |    
 |--------------------------------------------------------|-----------------------------------|
-|    Epirubicin Hydrochloride                       |        |     
-|    Cyclophosphamide                       |        |     
-|    Paclitaxel                       |        |     
+|    Epirubicin Hydrochloride                       |   1 (9.1)      |     
+|    Cyclophosphamide                       |   1 (9.1)      |     
+|    Paclitaxel                       |   0 (0)     |     
 
 
 ### Tabelle 12: Zielgerichtete Tumortherapien
@@ -193,8 +193,8 @@ Die folgenden Tabellen dienen als Orientierung für die statistische Analyse und
 |    Anastrozole (AI)                       |   1 (9.1)     |     
 |    Trastuzumab (anti-HER2 antibody)                      |   1 (9.1)     |     
 |    Palbociclib (CDK4/6 inhibitor)                       |   1 (9.1)     |   
-|    Tamoxifen (SERM)                       |  1 (9.1)      |  
-|    Abemaciclib (CDK4/6 inhibitor) / Verzenio                       |   1 (9.1)     |  
+|    Tamoxifen (SERM)                       |  0 (0)      |  
+|    Abemaciclib (CDK4/6 inhibitor) / Verzenio                       |   0 (0)     |  
 
 
 ### Tabelle 13: Sonstige Medikation
