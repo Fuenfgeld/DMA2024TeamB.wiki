@@ -170,10 +170,10 @@ Die folgenden Tabellen dienen als Orientierung für die statistische Analyse und
 | Komorbiditäten     | N (%)                 |    
 |--------------------------------------------------------|-----------------------------------|
 |    Coronary Heart Disease                       |     0   |     
-|    Atrial Fibrillation                       |     3   |     
+|    Atrial Fibrillation                       |     3 (27.3)  |     
 |    Cardiac Arrest                       |     0   |     
 |    History of cardiac arrest (situation)                       |     0   |     
-|    Stroke                       |     2   |     
+|    Stroke                       |     2 (18.2)  |     
 |    Myocardial Infarction                       |     0   |   
 |    History of myocardial infarction (situation)  |    0    |    
 
