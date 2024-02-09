@@ -190,11 +190,11 @@ Die folgenden Tabellen dienen als Orientierung für die statistische Analyse und
 
 | Therapie     | N (%)                 |    
 |--------------------------------------------------------|-----------------------------------|
-|    Anastrozole (AI)                       |        |     
-|    Trastuzumab (anti-HER2 antibody)                      |        |     
-|    Palbociclib (CDK4/6 inhibitor)                       |        |   
-|    Tamoxifen (SERM)                       |        |  
-|    Abemaciclib (CDK4/6 inhibitor) / Verzenio                       |        |  
+|    Anastrozole (AI)                       |   1 (9.1)     |     
+|    Trastuzumab (anti-HER2 antibody)                      |   1 (9.1)     |     
+|    Palbociclib (CDK4/6 inhibitor)                       |   1 (9.1)     |   
+|    Tamoxifen (SERM)                       |  1 (9.1)      |  
+|    Abemaciclib (CDK4/6 inhibitor) / Verzenio                       |   1 (9.1)     |  
 
 
 ### Tabelle 13: Sonstige Medikation
