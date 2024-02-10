@@ -92,35 +92,69 @@ e. **Einfluss nicht-Krebs-bedingter Begleitmedikationen auf QoL:**
 ![DataWarehouse_Schema_V10_20240204](https://github.com/Fuenfgeld/DMA2024TeamB/assets/156616648/eee346be-2341-474c-b61e-cb5c71ade923)
 
 
-# Transformation in Mapping
+# Transformation und Mapping der Quelldaten ins Data Warehouse
+
+Das vorliegende Kapitel bietet eine detaillierte Einsicht in den Prozess der Datenintegration und -transformation von Synthea-Quelldaten in unser Data Warehouse. Durch sorgfältiges Mapping und umfassende Transformationsschritte werden die ursprünglichen Quelldaten in strukturierte Data-Warehouse-Tabellen überführt. Die folgenden Abschnitte präsentieren eine Übersicht über die wichtigsten Variablen in den Fact- und Dimension-Tabellen sowie deren Ursprungsquellen in den Synthea-Daten. Diese umfassende Darstellung soll eine klare Verständlichkeit für die Ursprünge und Bedeutungen der Daten im Data Warehouse gewährleisten.
 
 
 *Fact-Tabelle:* `F_BreastCancerQoL`
 
-| Data Warehouse Variable | Ursprungsquellvariable | Bedeutung             |
-|-------------------------|------------------------|-----------------------|
-| Agre_group_diagnosis    | N/A                 | Kategorien des Alters zum Zeitpunkt der Diagnose: 1; 2; 3; 4; 0  aus d_Agegroups |
-| Primary_Tumor_ID          | N/A    | ID aus d_Primarytumor  |
-| Comorbidity_ID          | N/A    | ID aus d_Comorbidity  |
-| Commorbidity_Yes_No     | conditions.description | IF conditions.description IS NOT NULL AND conditions.code IS NOT 254837009 THAN Commorbidity_YESNO IS YES; IF conditions.code ≠ 254837009 AND conditions.description IS NULL THAN Commorbidity_YESNO IS NO |
-| Ethnicity                    | Patients.Ethnicity                   | ...                   |
-| Gender                     | Patients.Gender                  | ...                   |
-| Cancertherapy_ID                     | N/A                    | ID aus d_Cancertherapy                  |
-| Chemotherapy YesNo                     |                     | IF Medications.Reasoncode IS 254837009 AND Medication.CODE IS  1732186   OR 1734919    OR 583214 THAN Chemotherapy_Yes_NO IS "YES", Otherwise "NO"    |
-| Targetedtherapy YesNO                  |                     | IF Medications.Reasoncode IS 254837009 AND Medication.CODE IS  199224   OR 2119714    OR 1601380 OR  198240 OR 1946840 THAN Targetedtherapy_Yes_NO IS "YES", Otherwise "NO"                   |
-| Medication_ID                     | N/A                   | ID aus d_Medciations                   |
-| Medication_YesNo                   |                 | IF Medications.Reasoncode IS NOT NOT 254837009 AND Medication.CODE IS NOT NULL THAN Medication_YesNo IS "YES", Otherwise "NO"                      |
-| QoL_Value_First                   | Observations.Value                    | USE Observation.value IF Observations.CODE IS "QOLS" AND  Observations.Date IS MINIMUM                 |
-| QoL_Value_LAST                  | Observations.Value                    | USE Observation.value IF Observations.CODE IS "QOLS" AND  Observations.Date IS MAXIMUM                 |
+| Data Warehouse Variable     | Ursprungsquellvariable          | Bedeutung                                                                                                      |
+|-----------------------------|---------------------------------|----------------------------------------------------------------------------------------------------------------|
+| PatientId                   | p.id                            | Eindeutige Identifikationsnummer für jeden Patienten in den Synthea-Quelldaten.                                 |
+| Age_group_diagnosis_ID      | STRFTIME('%Y', 'now') - STRFTIME('%Y', p.birthdate) - (STRFTIME('%m-%d', 'now') < STRFTIME('%m-%d', p.birthdate)) AS AGE_diagnosis | Altersgruppe des Patienten zum Zeitpunkt der Krebsdiagnose, basierend auf dem Alter in den Synthea-Quelldaten.  |
+| Primary_Tumor_ID           | o.encounter AS ID, MAX(CASE WHEN o.code IN ('85319-2', '10480-2', '21908-9', '21906-3', '21905-5', '21907-1') THEN o.value END) AS PRIMARYTUMOR_ID | Eindeutige Identifikationsnummer für den primären Tumor des Patienten, basierend auf histologischen Informationen aus den Synthea-Quelldaten. |
+| Comorbidity_ID             | c.code                          | Eindeutige Identifikationsnummer für die Begleiterkrankung des Patienten in den Synthea-Quelldaten.            |
+| Comorbidity_YesNo          | c.code                          | Binäre Kennzeichnung, ob der Patient eine Begleiterkrankung hat (1) oder nicht (0), basierend auf den Synthea-Quelldaten. |
+| Ethnicity                   | p.ethnicity                     | Ethnische Zugehörigkeit des Patienten aus den Synthea-Quelldaten.                                              |
+| Gender                      | p.gender                        | Geschlecht des Patienten aus den Synthea-Quelldaten.                                                           |
+| Cancertherapy_ID           | m.code                          | Eindeutige Identifikationsnummer für die Krebstherapie des Patienten in den Synthea-Quelldaten.               |
+| Chemotherapy_YesNo         | CASE WHEN Description LIKE '%Epirubicin%' THEN 1 WHEN Description LIKE '%Cyclophosphamide%' THEN 1 WHEN Description LIKE '%Paclitaxel%' THEN 1 ELSE 0 END AS CHEMOTHERAPY | Binäre Kennzeichnung, ob der Patient eine Chemotherapie erhält (1) oder nicht (0), basierend auf den Synthea-Quelldaten. |
+| Targetedtherapy_YesNo      | CASE WHEN Description LIKE '%Anastrozole%' THEN 1 WHEN Description LIKE '%Trastuzumab%' THEN 1 WHEN Description LIKE '%Palbociclib%' THEN 1 WHEN Description LIKE '%Tamoxifen%' THEN 1 WHEN Description LIKE '%Verzenio%' THEN 1 ELSE 0 END AS TARGETEDTHERAPY | Binäre Kennzeichnung, ob der Patient eine zielgerichtete Therapie erhält (1) oder nicht (0), basierend auf den Synthea-Quelldaten. |
+| Medication_ID               | m.code                          | Eindeutige Identifikationsnummer für die Medikation des Patienten in den Synthea-Quelldaten.                  |
+| Medication_YesNo           | m.code                          | Binäre Kennzeichnung, ob der Patient Medikation erhält (1) oder nicht (0), basierend auf den Synthea-Quelldaten. |
+| QoL_Value_first             | o.value (QoLS)                  | Erster gemessener Wert der Lebensqualität des Patienten, basierend auf den Synthea-Quelldaten.                |
+| QoL_Value_last              | o.value (QoLS)                  | Letzter gemessener Wert der Lebensqualität des Patienten, basierend auf den Synthea-Quelldaten.               |
 
 
-*D-Tabelle:* d_Primarytumor
-| Data Warehouse Variable | Ursprungsquellvariable | Bedeutung             |
-|-------------------------|------------------------|-----------------------|
-|ID|   Encounter aus Observations  |   |
-|HER2_Status| VALUE aus Observations WHEN Code IS "85319-2"    |   |-
-|HR_Status|  VALUE aus Observations WHEN Code IS "10480-2"   |   |
-|Stage| VALUE aus Observations WHEN Code IS "21908-9"    |   |
-|Nodal_Status|  VALUE aus Observations WHEN Code IS "21906-3"   |   |
-|T_Status|  VALUE aus Observations WHEN Code IS "21905-5"   |   |
-|M_Status|  VALUE aus Observations WHEN Code IS "21907-1"   |   |
+*D-Tabelle:* d_Agegroups
+
+| Data Warehouse Variable   | Ursprungsquellvariable  | Ursprungstabelle | Bedeutung                                        |
+|---------------------------|-------------------------|-------------------|--------------------------------------------------|
+| ID                        | Integer [primary key]  |                   | Eindeutige Identifikationsnummer für die Altersgruppe in den Data-Warehouse-Daten.                 |
+| Age_group                 | String [not null]      |                   | Bezeichnung der Altersgruppe, z.B. '<50' oder '>=50'.                                               |
+| Min_Age                   | Integer [not null]     |                   | Minimales Alter, das die Altersgruppe repräsentiert.                                                 |
+| Max_Age                   | Integer [not null]     |                   | Maximales Alter, das die Altersgruppe repräsentiert.                                                 |
+
+
+*D-Tabelle:* d_Patients
+
+| Data Warehouse Variable   | Ursprungsquellvariable | Ursprungstabelle | Bedeutung                                                                                            |
+|---------------------------|------------------------|-------------------|------------------------------------------------------------------------------------------------------|
+| Id                        | p.id                   | patients          | Eindeutige Identifikationsnummer für jeden Patienten in den Synthea-Quelldaten.                     |
+| AGE_Studyinclusion        | STRFTIME(...)          | patients, conditions| Alter des Patienten zum Zeitpunkt der Studienaufnahme basierend auf den Synthea-Quelldaten.          |
+| AGE_diagnosis             | STRFTIME(...)          | patients, conditions| Alter des Patienten zum Zeitpunkt der Krebsdiagnose basierend auf den Synthea-Quelldaten.            |
+| Maritalstatus             | p.marital              | patients          | Familienstand des Patienten aus den Synthea-Quelldaten.                                              |
+
+
+*D-Tabelle:* d_Comorbidity
+
+| Data Warehouse Variable   | Ursprungsquellvariable  | Ursprungstabelle | Bedeutung                                                |
+|---------------------------|-------------------------|-------------------|----------------------------------------------------------|
+| ID                        | code                    | medications       | Eindeutige Identifikationsnummer für jedes Medikament.    |
+| Description               | Description             | medications       | Beschreibung des Medikaments aus den Synthea-Quelldaten.  |
+
+
+*D-Tabelle:* d_PrimaryTumor
+
+| Data Warehouse Variable   | Ursprungsquellvariable  | Ursprungstabelle | Bedeutung                                                |
+|---------------------------|-------------------------|-------------------|----------------------------------------------------------|
+| ID                        | o.encounter             | observations      | Eindeutige Identifikationsnummer für den primären Tumor.  |
+| HER2_Status               | MAX(CASE WHEN ...        | observations      | HER2-Status des primären Tumors aus den Synthea-Quelldaten. |
+| HR_Status                 | MAX(CASE WHEN ...        | observations      | HR-Status des primären Tumors aus den Synthea-Quelldaten.   |
+| Stage                     | MAX(CASE WHEN ...        | observations      | Stadium des primären Tumors aus den Synthea-Quelldaten.     |
+| Nodal_Status              | MAX(CASE WHEN ...        | observations      | Nodaler Status des primären Tumors aus den Synthea-Quelldaten. |
+| T_Status                  | MAX(CASE WHEN ...        | observations      | T-Status des
+
+
+
