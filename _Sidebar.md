@@ -5,7 +5,7 @@ Planung
 - [Datenschutzfolgeabschätzung](https://github.com/Fuenfgeld/DMA2024TeamB/wiki/Datenschutzfolgeabsch%C3%A4tzung)
 
 Datenerhebung
-- [Quelldatenbank](https://github.com/Fuenfgeld/DMA2024TeamB/wiki/Quelldaten)
+- [Quelldaten](https://github.com/Fuenfgeld/DMA2024TeamB/wiki/Quelldaten)
 
 Datenverarbeitung
 - [Erstellung-Quelldatenbank](https://github.com/Fuenfgeld/DMA2024TeamB/wiki/Erstellung-Quelldatenbank)
