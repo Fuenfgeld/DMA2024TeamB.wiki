@@ -157,4 +157,9 @@ Das vorliegende Kapitel bietet eine detaillierte Einsicht in den Prozess der Dat
 | T_Status                  | MAX(CASE WHEN ...        | observations      | T-Status des
 
 
+# ETL Prozess
+Der ETL-Code (Extraktion, Transformation und Laden) dieses Projekts liegt im [ETL-Notebook](https://github.com/Fuenfgeld/DMA2024TeamB/blob/main/Code/Datawarehouse_TeamB_V2_20240204.ipynb). Dieses Colab-Notebook führt die notwendigen Schritte durch, um die Quelldaten aus dem Synthea Breast Cancer-Datensatz zu extrahieren, zu transformieren und in eine Data Warehouse-Datenbank zu laden. Durch die Ausführung dieses Codes wird die Grundlage für Analysen und Auswertungen geschaffen, die Einblicke in verschiedene Aspekte des Brustkrebsdatensatzes ermöglichen.
 
+**Hinweis:** Vor der Ausführung des Notebooks ist es wichtig sicherzustellen, dass die Quelldaten auf Google Drive verfügbar sind und die Ziel-SQLite-Datenbank den Namen `TeamB_Warehouse.db` trägt.
+
+Bitte beachte, dass für die Verwendung des ETL-Codes grundlegende Kenntnisse in der Verwendung von Colab-Notebooks und SQL erforderlich sind. 
