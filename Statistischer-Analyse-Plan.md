@@ -1,4 +1,4 @@
-# ## ### # Statistische Analyse
+# Statistische Analyse
 
 Es werden deskriptive Statistiken angewendet, um einen ersten Überblick über die Daten zu erhalten. Es werden Mittelwerte, Standardabweichungen, Median und Interquartilsabstände für verschiedene Variablen berechnet, um zentrale Tendenzen und Streuungen zu verstehen.
 
