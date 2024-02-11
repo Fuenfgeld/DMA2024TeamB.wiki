@@ -13,3 +13,6 @@ Datenverarbeitung
 
 Datenanalyse
 - [Statistischer Analyse Plan](https://github.com/Fuenfgeld/DMA2024TeamB/wiki/Statistischer-Analyse-Plan)
+
+Archivierung
+- [Archivierungskonzept](https://github.com/Fuenfgeld/DMA2024TeamB/wiki/Archivierungskonzept)
