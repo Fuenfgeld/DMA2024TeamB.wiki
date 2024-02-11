@@ -1,16 +1,16 @@
-## 1. Administrative Daten
+# Administrative Daten
 
 |          | Übersicht |
 | ---      | ---       |
 | Projektname  | DMA2024TeamB | 
-| Projekttitel | _PRECISE-BC: Probing QALY Changes in Breast Cancer Patients with and without Comorbidities_ |
-| Projektbeschreibung | Retrospektive Studie, die sich der umfassenden Analyse der Auswirkungen von Brustkrebs auf die QALY widmet, unter Nutzung eines synthetisch hergestellten Datensatz. -> [Projekoutlines](https://github.com/Fuenfgeld/DMA2024TeamB/wiki/Projektoutline-und-Studienziele)|
-| Projektlaufzeit | 15.01.2024 / 15.02.2024 |
-| Projektrahmen | Projektarbeit im Modul Datenmanagement und Archivierung im Umfeld der Forschung (BIDS-Masterstudiengang) |
+| Projekttitel | **PRECISE-BC**: Probing QALY Changes in Breast Cancer Patients with and without Comorbidities |
+| Projektbeschreibung | Retrospektive Studie, die sich der umfassenden Analyse der Auswirkungen von Brustkrebs auf die Lebensqualität (QALY) widmet, unter Nutzung eines synthetisch hergestellten Datensatz. -> [Projektoutline und Studienziele](https://github.com/Fuenfgeld/DMA2024TeamB/wiki/Projektoutline-und-Studienziele)|
+| Projektlaufzeit | 15.01.2024 / 22.02.2024 |
+| Projektrahmen | Projektarbeit im Modul Datenmanagement und Archivierung im Umfeld der Forschung [(BIDS-Masterstudiengang, Hochschule Mannheim)](https://www.master-bids.hs-mannheim.de/) |
 | Finanzierung | Eigenfinanzierung | 
 | Zuständige Ethikkommission | N/A | 
 
-## 2. Verantwortlichkeit
+# Verantwortlichkeit
 
 | Rolle | Name |
 | -- | -- |
@@ -21,15 +21,15 @@
 | Forscher, Datenmanager | Moritz Milewski |
 
 
-## 3. Datenmanagement
-### 3.1 Datenerhebung
+# Datenmanagement
+## 1. Datenerhebung
 
-**A. Beschreibung der Forschungsdaten**
+### A. Beschreibung der Forschungsdaten
 
-Die Datengrundlage des Projekts ist einer von [Synthea](https://github.com/synthetichealth/synthea) generierter Datensatz aus synthetischen Patientendaten. Synthea ist eine Open-Source-Softwareplattform, die für die Generierung von synthetischen Patientendaten verwendet wird, um für Gesundheitsinformatik-Projekte innerhalb der Datenschutzbestimmungen realistische Szenarien zu simulieren. Der Datensatz _"Breast Cancer"_ wurde ausgewertet.
+Die **Datengrundlage** des Projekts ist einer von [Synthea](https://github.com/synthetichealth/synthea) generierter Datensatz aus synthetischen Patientendaten. Synthea ist eine Open-Source-Softwareplattform, die für die Generierung von synthetischen Patientendaten verwendet wird, um für Gesundheitsinformatik-Projekte innerhalb der Datenschutzbestimmungen realistische Szenarien zu simulieren. Der Datensatz _"Breast Cancer"_ wurde ausgewertet.
 Eine ausführliche Beschreibung des Datensatzes: [Quelldaten](https://github.com/Fuenfgeld/DMA2024TeamB/wiki/Quelldaten)
 
-Übersicht:
+**Übersicht der Datenformate:**
 Datenart | Details | Format(e)
 -- | -- | --
 Quelldaten | von Synthea bereitgestellte Tabellen mit Rohdaten | .csv
@@ -38,57 +38,62 @@ Code | Colab Notebooks, SQL Statements | .ipynb, .sql
 Dokumentation | Metadaten, Diagramme | .md, .png
 Ergebnisse | Tabellen, Abbildungen | .csv, .png
 
-**B. Datenverarbeitung und Analyse**
+### B. Datenverarbeitung und Analyse
 
-Die Datenverarbeitung innerhalb des Projekts umfasst die folgenden Schritte:
-- Erstellung Quelldatenbank: Import der [Quelldaten](https://github.com/Fuenfgeld/DMA2024TeamB/wiki/Quelldaten)
- im [csv-Format in eine SQLite-Datenbank](https://github.com/Fuenfgeld/DMA2024TeamB/blob/main/teamb_import_csv_into_sql.ipynb)
-- Strukturiertes festlegen des [ETL Prozess](https://github.com/Fuenfgeld/DMA2024TeamB/wiki/ETL%E2%80%90Prozess): Extraktion und Transformation der Daten und [Import in ein Data Warehouse](https://github.com/Fuenfgeld/DMA2024TeamB/blob/main/Code/Datawarehouse_TeamB_V2_20240204.ipynb). 
-- Anonymisierung und Pseudonymisierung
+**Die Datenverarbeitung innerhalb des Projekts umfasst die folgenden Schritte:**
+- Erstellung Quelldatenbank: 
+   -  Import der [Quelldaten](https://github.com/Fuenfgeld/DMA2024TeamB/wiki/Quelldaten) im csv-Format in eine [SQLite-Datenbank](https://github.com/Fuenfgeld/DMA2024TeamB/blob/main/Code/teamb_import_csv_into_sql.ipynb)
+- Strukturiertes festlegen des [ETL Prozess](https://github.com/Fuenfgeld/DMA2024TeamB/wiki/ETL%E2%80%90Prozess): 
+  -  Das Data Warehouse wurde mittels SQL Commands erstellt und in ein [Pyton-skript](https://github.com/Fuenfgeld/DMA2024TeamB/blob/main/Code/Datawarehouse_TeamB_V2_20240204.ipynb) eingearbeitet. 
+  -  Verschiedene Schritte der [Pseudonymisierung](https://github.com/Fuenfgeld/DMA2024TeamB/wiki/Datenschutzfolgeabsch%C3%A4tzung#anonymisierung--pseudonymisierung)
 
-Analyse der Daten: 
-- Explorative Datenanalyse (EDA) zur Analyse der [Datenqualität](https://github.com/Fuenfgeld/DMA2024TeamB/blob/main/Code/EDA_template_teamb.ipynb)
+**Analyse der Daten:**
+- [Explorative Datenanalyse (EDA)](https://github.com/Fuenfgeld/DMA2024TeamB/blob/main/Code/EDA_template_teamb.ipynb) zur Analyse der Datenqualität 
+- [Statistischer Analyse Plan](https://github.com/Fuenfgeld/DMA2024TeamB/wiki/Statistischer-Analyse-Plan) 
+- Beantwortung der Forschungsfrage ([Ergebnisse](Link folg))
 
-- [Statistischer Analyse Plan](https://github.com/Fuenfgeld/DMA2024TeamB/wiki/Statistischer-Analyse-Plan) Beantwortung der Forschungsfrage ([Ergebnisse](Link folg))
+### C. Massnahmen zur Qualitätssicherung
 
-**C. Massnahmen zur Qualitätssicherung**
-
-Die Qualität der Daten wird überprüft auf:
+Das Data Warehaouse in diesem Projekt wurde mittles SQL-Commands erstellt, und anschliessend in ein Pyton Skript eingearbeitet.
+Im Rahme der Erstellung des Data Warehouse mittles SQL wurden folgende mögliche Qualitätsmengel behoben:
 - Duplikate (mehrfach vorliegende Datensätze)
 - Vollständigkeit der Daten (leere Datensätze, fehlende Werte)
-- Plausibilität
 
+Im Anschluss wurde der Datensatz mittles [explorativer Datenanalyse (EDA)](https://github.com/Fuenfgeld/DMA2024TeamB/blob/main/Code/EDA_template_teamb.ipynb) auf Plausibilität überprüft.
 
-### 3.2 Datenspeicherung und Datenzugriff
-Dateiorganisation
+## 2. Datenspeicherung und Datenzugriff
+### A. Dateiorganisation
 Die Organisation der Dateien innerhalb des öffentlichen [GitHub Repository](https://github.com/Fuenfgeld/DMA2024TeamB):
-- *Code* für die generierten und verwendeten Skripte
-- *Daten* für die bereitgestellten und erzeugten Datensätze
-- *Dokumentation* für die projektbezogene Dokumentation der Daten und Datenverarbeitung
+- _**Code**_ für die generierten und verwendeten Skripte
+- _**Daten**_ für die bereitgestellten und erzeugten Datensätze
+- _**Dokumentation**_ für die projektbezogene Dokumentation der Daten und Datenverarbeitung
 
-Datenzugriff:
+### B. Datenzugriff:
 Öffentliches GitHub Repository
 - Leserechte: Öffentlichkeit
 - Schreibrechte: alle Projektbeteiligte
 - Adminrechte: Projektleitung
 
-### 3.3 Datendokumentation und Metadaten erstellen
+## 3. Datendokumentation und Metadaten erstellen
 Die Dokumentation der Daten und Datenverarbeitung erfolgt im öffentlichen [Wiki](https://github.com/Fuenfgeld/DMA2024TeamB/wiki) des GitHub Repositories.
 
-### 3.4 Data Sharing
-Erfüllung der FAIR-Prinzipien:
+## 4. Data Sharing
 
-**Findable (Auffindbarkeit):**
+### A. Erfüllung der FAIR-Prinzipien
+
+**_Findable_ (Auffindbarkeit):**
 Es erfolgt eine umfangreiche Dokumentation der im Projekt verarbeiteten Daten (Daten, Code, Ergebnisse) im [GitHub Wiki](https://github.com/Fuenfgeld/DMA2024TeamB/wiki) mit direkten Links zu den entsprechenden Codes oder Daten.
 
-**Accessible (Zugänglichkeit):**
+**_Accessible_ (Zugänglichkeit):**
 Über das [GitHub Repository](https://github.com/Fuenfgeld/DMA2024TeamB/) besteht ein öffentlicher Zugriff auf die im Projekt verarbeiteten Daten (Daten, Code, Ergebnisse) sowie die im [GitHub Wiki](https://github.com/Fuenfgeld/DMA2024TeamB/wiki) verfügbare Dokumentation und Metadaten.
 Für den Zugriff auf die öffentlich bereitgestellten Daten ist keine weitere Authentifizierung oder Autorisierung notwendig.
 
-**Interoperable (Interoperabilität):**
-Im Projekt werden plattformunabhängige Standard-Dateiformate verwendet (vergleiche Beschreibug der Forschungsdaten weiter oben).
+**_Interoperable_ (Interoperabilität):**
+Im Projekt werden plattformunabhängige Standard-Dateiformate verwendet (vgl. [Beschreibung der Forschungsdaten](https://github.com/Fuenfgeld/DMA2024TeamB/wiki/Datenmanagementplan/_edit#a-beschreibung-der-forschungsdaten)).
 
-**Reusable (Wiederverwendbarkeit):**
+**_Reusable_ (Wiederverwendbarkeit):**
 Es erfolgt eine umfangreiche Dokumentation der im Projekt verarbeiteten Daten (Daten, Code, Ergebnisse) im [GitHub Wiki](https://github.com/Fuenfgeld/DMA2024TeamB/wiki) mit direkten Links auf den entsprechenden Code oder die Daten.
 
-**Die Archivierung** der in diesem Projekt verarbeiteten und erstellten Daten, Codes, Skripte und Ergebnisse erfolgt über das bereitgestellte GitHub Repository [Fuenfgeld/DMA2024TeamB](https://github.com/Fuenfgeld/DMA2024TeamB).
+### B. Archivierung
+
+Die Archivierung der in diesem Projekt verarbeiteten und erstellten Daten, Codes, Skripte und Ergebnisse erfolgt über das bereitgestellte GitHub Repository [Fuenfgeld/DMA2024TeamB](https://github.com/Fuenfgeld/DMA2024TeamB). Vgl. -> [Archivierungskonzept](https://github.com/Fuenfgeld/DMA2024TeamB/wiki/Archivierungskonzept)
