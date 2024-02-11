@@ -16,7 +16,7 @@ Die verwendeten Quelldaten enthalten umfangreiche personenbezogene Daten wie Bir
 
 Zusätzlich enthält jeder Patienten-Datensatz eine ID, welche den Patienten innerhalb des gesamten Datensatzes eindeutig identifiziert.
 
-Ausserdem werden im gesamten Projekt personenbezogene Gesundheitsdaten, wie Diagnosen, erfolgten Behandlungen und Therapien erfasst, gespeichert und verarbeitet. Diese fallen als besondere Kategorie personenbezogener Daten ebenfalls unter [Art. 9 DSGVO](https://dsgvo-gesetz.de/art-9-dsgvo/).
+Ausserdem werden im gesamten Projekt personenbezogene Gesundheitsdaten, wie Diagnosen, erfolgte Behandlungen und Therapien erfasst, gespeichert und verarbeitet. Diese fallen als besondere Kategorie personenbezogener Daten ebenfalls unter [Art. 9 DSGVO](https://dsgvo-gesetz.de/art-9-dsgvo/).
 
 ## Massnahmen zur Risikominderung
 ### Analyse der Datenerzeugungsmethoden
