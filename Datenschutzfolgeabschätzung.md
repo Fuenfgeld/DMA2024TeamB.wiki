@@ -11,7 +11,7 @@ _Gemäss [Art. 9 Abs. 1 DSGVO](https://dsgvo-gesetz.de/art-9-dsgvo/) werden Gesu
 
 ## Personen bezogene Daten
 
-Die verwendeten Quelldaten enthalten umfangreiche personenebezogene Daten wie BirthDate (Geburtsdatum), Ethnicity (Ethnischer Ursprung), Gender (Geschlecht) sowie komplette Adresse 
+Die verwendeten Quelldaten enthalten umfangreiche personenbezogene Daten wie BirthDate (Geburtsdatum), Ethnicity (Ethnischer Ursprung), Gender (Geschlecht) sowie komplette Adresse 
 (Address (Adresse), City (Stadt), County (County), State (Staat), ZIP (Postleitzahl)) und weitere, vergl. [Tabelle "Patient"](https://github.com/Fuenfgeld/DMA2024TeamB/wiki/Quelldaten#patients) in den [Quelldaten](https://github.com/Fuenfgeld/DMA2024TeamB/wiki/Quelldaten).
 
 Zusätzlich enthält jeder Patienten-Datensatz eine ID, welche den Patienten innerhalb des gesamten Datensatzes eindeutig identifiziert.
@@ -19,25 +19,25 @@ Zusätzlich enthält jeder Patienten-Datensatz eine ID, welche den Patienten inn
 Ausserdem werden im gesamten Projekt personenbezogene Gesundheitsdaten, wie Diagnosen, erfolgten Behandlungen und Therapien erfasst, gespeichert und verarbeitet. Diese fallen als besondere Kategorie personenbezogener Daten ebenfalls unter [Art. 9 DSGVO](https://dsgvo-gesetz.de/art-9-dsgvo/).
 
 ## Massnahmen zur Risikominderung
-###  1. Analyse der Datenerzeugungsmethoden
+### Analyse der Datenerzeugungsmethoden
 
-Auf Grund der Verwendung von synthetischen Daten muss eine Analyse der Datenerzeugungsmethoder erfolgen.
-Die Grundlage von Synthea™ basiert auf mehreren Prinzipien und Techniken:
+Auf Grund der Verwendung von synthetischen Daten muss eine Analyse der Datenerzeugungsmethode erfolgen.
+Die Grundlage von [Synthea™](https://synthetichealth.github.io/synthea/) basiert auf mehreren Prinzipien und Techniken:
 
 **Generative Modellierung**: Synthea™ verwendet generative Modelle und Algorithmen, um realistische Patientendaten zu erstellen, die auf statistischen Annahmen, medizinischem Wissen und den Eigenschaften echter Gesundheitsdaten basieren. Dabei werden verschiedene Faktoren wie demografische Merkmale, medizinische Vorgeschichte, Krankheitsverläufe und Behandlungen berücksichtigt.
 
 **Anonymisierung**: Synthea™ stellt sicher, dass die generierten Patientendaten keine direkten Verbindungen zu realen Personen aufweisen und somit die Privatsphäre und den Datenschutz gewährleisten. Persönlich identifizierbare Informationen werden anonymisiert oder pseudonymisiert, um die Rückverfolgbarkeit zu verhindern.
 
-### 2. Anonymisierung / Pseudonymisierung
+### Anonymisierung / Pseudonymisierung
 
 Da es sich in unserem Projekt um synthetische Daten handelt, werden die Quelldaten [(.csv Files)](https://github.com/Fuenfgeld/DMA2024TeamB/tree/main/Daten/Quellendaten) trotz der enthaltenen personenbezogenen Daten nicht anonymisiert oder pseudonymisiert und unverändert im GitHub Repository bereitgestellt. Im realen Leben würden diese Informationen beispielsweise in einem Patienteninformationssystem gespeichert, das über eine Regulierung verfügt und das durch diverse Sicherheitsmassnahmen gegen unbefugten Zugriff schützt ist. 
 
-Zwecks Übung wurden folgende Überlegungen zur Anonymisierung und Aggregation sensibler Informationen im [ETL-Prozess](https://github.com/Fuenfgeld/DMA2024TeamB/wiki/ETL%E2%80%90Prozess) druchgeführt: 
-- Im Sinne der Datenminimierung werden nur die für die Beantwortung der Forschungsfrage relevanten personenbezogenen Informationen aus der Quelldatendatenbank in die Data Warehouse-Datenbank überfürht.
-- Pseudoanonymisierung: Ersetzten der Synthea™ Patienten-ID durch eine zufällige, vortlaufenden Studien-ID. (LINK COLAB-BOOK)
-- Agreggation von Informationen: Ersetzen des Geburtsdatums durch Alterskategorien, z.B. 40-45 Jahre, 45-50 Jahre usw.
+Zwecks Übung wurden folgende Überlegungen zur Anonymisierung und Aggregation sensibler Informationen im [ETL-Prozess](https://github.com/Fuenfgeld/DMA2024TeamB/wiki/ETL%E2%80%90Prozess) durchgeführt: 
+- Im Sinne der Datenminimierung werden nur die für die Beantwortung der Forschungsfrage relevanten personenbezogenen Informationen aus der Quelldatendatenbank in die Data Warehouse-Datenbank überführt.
+- Pseudoanonymisierung: Ersetzten der Synthea™ Patienten-ID durch eine zufällige, fortlaufende Studien-ID. (LINK COLAB-BOOK)
+- Aggregation von Informationen: Ersetzen des Geburtsdatums durch Alterskategorien, z.B. 40-45 Jahre, 45-50 Jahre usw.
 
-### 3. Zugriff
+### Zugriff
 Alle in diesem [GitHub-Repository](https://github.com/Fuenfgeld/DMA2024TeamB) enthaltenen Informationen, inklusive der Quelldaten, sind öffentlich zugänglich.
 
 ## Mögliche Risiken bezüglich der Daten allgemein
@@ -53,7 +53,7 @@ Im Falle einer rechtswidrigen Nutzung von Quellen und Informationen könnten die
 ### Anderes Risiko 
 
 Eine absichtliche oder unabsichtliche Kontaminierung der Daten durch am Projekt beteiligte Personen ist nicht auszuschliessen.
-Zusätzlihxh erfolgt nach Abschluss der Studie keine weitere Überprüfung der hier dokumentierten Codes und Daten. Bestimmte Softwarebibliotheken sind für die korrekte Durchführung der Untersuchung erforderlich. Zugrundeliegende Infrastrukturdienste wie GitHub oder Google Drive können vom Betreiber eingestellt werden. Eine Haftung für die Kontamination mit Malware oder Schadsoftware kann nicht übernommen werden. Die Ausführung der Codes erfolgt auf eigene Gefahr.
+Zusätzlich erfolgt nach Abschluss der Studie keine weitere Überprüfung der hier dokumentierten Codes und Daten. Bestimmte Softwarebibliotheken sind für die korrekte Durchführung der Untersuchung erforderlich. Zugrundeliegende Infrastrukturdienste wie GitHub oder Google Drive können vom Betreiber eingestellt werden. Eine Haftung für die Kontamination mit Malware oder Schadsoftware kann nicht übernommen werden. Die Ausführung der Codes erfolgt auf eigene Gefahr.
 
 ### Grad des Risikos laut Risikoanalyse
 Gemäss [Risikoanalyse](https://www.lda.bayern.de/de/thema_dsfa.html) werden die Restrisiken von Datenverlust (1), Datenmissbrauch (2) und mögliche Kontaminierung mittels Schadsoftware (3) als _geringe Risiken_ eingestuft. Sowohl die Schwere, als auch die Eintrittswahrscheinlichkeit des möglichen Schadens ist gering. Dadurch ergeben sich laut DSGVO folgende Ausnahmen verschiedener Verpflichtungen, so dass diese Maßnahmen nicht durchgeführt werden müssen:
@@ -61,20 +61,20 @@ Gemäss [Risikoanalyse](https://www.lda.bayern.de/de/thema_dsfa.html) werden die
 - Bei einer Datenschutzverletzung ohne Risiko (z. B. Fehlversand innerhalb einer Organisation) muss die Datenschutzaufsichtsbehörde nicht informiert werden.
 - Ein Verzeichnis der Verarbeitungstätigkeiten ist bei geringem Risiko nicht zu erstellen.
 
-## Schutzmasnahmen
-Das primäre Ziel des im Rahmen des Masterstudiengangs [Biomedizinische Informatik und Data Science](https://www.master-bids.hs-mannheim.de/) hier durchgeführten Projektes, ist die Illustration der Durchführung und umfassende Dokumentation eines datenbasierten Forschungsprojekts. Zu diesem Zweck wurden synthetisch generierte Patientendaten verwendet. Daher sind nur sehr wenige Schutz- und Abhilfemassnahmen erforderlich. Zu Übungszwecken wurden die folgenden Massnahmen ungesetzt, um das Vorgehen in einem Projekt mit echten retrospektiven Patientendaten ab zu bilden:
+## Schutzmassnahmen
+Das primäre Ziel des im Rahmen des Masterstudiengangs [Biomedizinische Informatik und Data Science](https://www.master-bids.hs-mannheim.de/) hier durchgeführten Projektes, ist die Illustration der Durchführung und umfassende Dokumentation eines datenbasierten Forschungsprojekts. Zu diesem Zweck wurden synthetisch generierte Patientendaten verwendet. Daher sind nur sehr wenige Schutz- und Abhilfemassnahmen erforderlich. Zu Übungszwecken wurden die folgenden Massnahmen ungesetzt, um das Vorgehen in einem Projekt mit echten retrospektiven Patientendaten abzubilden:
 
 - **Datenminimierung**: Nur die für die Beantwortung der Forschungsfrage relevanten personenbezogenen Informationen werden  aus der Quelldatendatenbank in die Data Warehouse-Datenbank überführt. _->Reduzierung Risiko für Datenmissbrauch_
-- **Pseudoanonymisierung**: Ersetzten der Synthea™ Patienten-ID durch eine zufällige, vortlaufenden Studien-ID, damit ein Rückschluss auf Patienten anhand dieser Identifikationsnummern nicht mehr möglich ist. _->Reduzierung Risiko für Datenmissbrauch_
-- **Agreggation von Informationen**: rEsetzen des Geburtsdatums durch Alterskategorien. _->Reduzierung Risiko für Datenmissbrauch_
-- **IT-System**: Verwendung von IT-Infrastrukturen mit Versionkontrolle und zugrundeliegendem Backup-Konzepten (Google Drive und GitHub). _-> Reduzierung Risiko für Datenverlust und Kontaminierung_
+- **Pseudoanonymisierung**: Ersetzten der Synthea™ Patienten-ID durch eine zufällige, fortlaufende Studien-ID, damit ein Rückschluss auf Patienten anhand dieser Identifikationsnummern nicht mehr möglich ist. _->Reduzierung Risiko für Datenmissbrauch_
+- **Aggregation von Informationen**: Ersetzen des Geburtsdatums durch Alterskategorien. _->Reduzierung Risiko für Datenmissbrauch_
+- **IT-System**: Verwendung von IT-Infrastrukturen mit Versionskontrolle und zugrundeliegendem Backup-Konzepten (Google Drive und GitHub). _-> Reduzierung Risiko für Datenverlust und Kontaminierung_
 
 Die folgenden Schutz- und Abhilfemassnahmen sind erforderlich, um den Schutz und die Sicherheit von reellen retrospektiven Patientendaten unter anderem zu gewährleisten:
 
 - Ein gesichertes zugriffsgeschütztes System zur Speicherung und Verarbeitung der Quelldaten
-- Indivuduelle Zugrifssknotrolle der Datenbank/ Datenbanken
+- Individuelle Zugriffsskontrolle der Datenbank/ Datenbanken.
 - Datenverarbeitung nur für die in der Patienteninformation und -einwilligung festgelegten Zwecke.
 - Anonymisierung (inklusive Überprüfung) oder Pseudonymisierung, bevor die Daten für Forschungs- und Publikationszwecke bereitgestellt werden.
-- Trennung der Speicherote von personenbezogenen Daten und pseudonymisierten medizinischen Daten (Informationelle Gewaltenteilung)
+- Trennung der Speicherorte von personenbezogenen Daten und pseudoanonymisierten medizinischen Daten (Informationelle Gewaltenteilung).
 
 
