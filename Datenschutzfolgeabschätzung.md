@@ -1,4 +1,5 @@
-### PRECISE_BC  _UNDER CONSTRUCTION_
+### PRECISE_BC 
+Dies ist ein Data Management Projekt welches im Rahmen des [Online-Masters „Biomedizinische Informatik und Data Science“](https://www.master-bids.hs-mannheim.de/) der Hochschule Mannheim durchgeführt wird. Zweck ist in erster Linie die Illustration der Durchführung und umfassende Dokumentation eines datenbasierten Forschungsprojekts.
 
 ## Kurzbeschreibung des Projektes
 
@@ -11,7 +12,7 @@ _Gemäss [Art. 9 Abs. 1 DSGVO](https://dsgvo-gesetz.de/art-9-dsgvo/) werden Gesu
 ## Personen bezogene Daten
 
 Die verwendeten Quelldaten enthalten umfangreiche personenebezogene Daten wie BirthDate (Geburtsdatum), Ethnicity (Ethnischer Ursprung), Gender (Geschlecht) sowie komplette Adresse 
-(Address (Adresse), City (Stadt), County (County), State (Staat), ZIP (Postleitzahl)) und weitere, vergl. Patient
+(Address (Adresse), City (Stadt), County (County), State (Staat), ZIP (Postleitzahl)) und weitere, vergl. [Tabelle "Patient"](https://github.com/Fuenfgeld/DMA2024TeamB/wiki/Quelldaten#patients) in den [Quelldaten](https://github.com/Fuenfgeld/DMA2024TeamB/wiki/Quelldaten).
 
 Zusätzlich enthält jeder Patienten-Datensatz eine ID, welche den Patienten innerhalb des gesamten Datensatzes eindeutig identifiziert.
 
@@ -29,9 +30,9 @@ Die Grundlage von Synthea™ basiert auf mehreren Prinzipien und Techniken:
 
 ### 2. Anonymisierung / Pseudonymisierung
 
-Da es sich in unserem Projekt um synthetische Daten handelt, werden die Quelldaten (.csv Files) trotz der enthaltenen personenbezogenen Daten nicht anonymisiert oder pseudonymisiert und unverändert im GitHub Repository bereitgestellt. Im realen Leben würden diese Informationen beispielsweise in einem Patienteninformationssystem gespeichert, das über eine Regulierung verfügt und das durch diverse Sicherheitsmassnahmen gegen unbefugten Zugriff schützt ist. 
+Da es sich in unserem Projekt um synthetische Daten handelt, werden die Quelldaten [(.csv Files)](https://github.com/Fuenfgeld/DMA2024TeamB/tree/main/Daten/Quellendaten) trotz der enthaltenen personenbezogenen Daten nicht anonymisiert oder pseudonymisiert und unverändert im GitHub Repository bereitgestellt. Im realen Leben würden diese Informationen beispielsweise in einem Patienteninformationssystem gespeichert, das über eine Regulierung verfügt und das durch diverse Sicherheitsmassnahmen gegen unbefugten Zugriff schützt ist. 
 
-Zwecks Übung wurden folgende Überlegungen zur Anonymisierung und Aggregation sensibler Informationen im ETL-Prozess druchgeführt: 
+Zwecks Übung wurden folgende Überlegungen zur Anonymisierung und Aggregation sensibler Informationen im [ETL-Prozess](https://github.com/Fuenfgeld/DMA2024TeamB/wiki/ETL%E2%80%90Prozess) druchgeführt: 
 - Im Sinne der Datenminimierung werden nur die für die Beantwortung der Forschungsfrage relevanten personenbezogenen Informationen aus der Quelldatendatenbank in die Data Warehouse-Datenbank überfürht.
 - Pseudoanonymisierung: Ersetzten der Synthea™ Patienten-ID durch eine zufällige, vortlaufenden Studien-ID. (LINK COLAB-BOOK)
 - Agreggation von Informationen: Ersetzen des Geburtsdatums durch Alterskategorien, z.B. 40-45 Jahre, 45-50 Jahre usw.
