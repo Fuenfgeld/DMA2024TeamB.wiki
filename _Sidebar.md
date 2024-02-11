@@ -14,6 +14,7 @@
 
 **Datenanalyse**
 - [Statistischer Analyse Plan](https://github.com/Fuenfgeld/DMA2024TeamB/wiki/Statistischer-Analyse-Plan)
+- [Datenanalyse und Resultate](https://github.com/Fuenfgeld/DMA2024TeamB/wiki/Datenanalyse-und-Resultate)
 
 **Archivierung**
 - [Archivierungskonzept](https://github.com/Fuenfgeld/DMA2024TeamB/wiki/Archivierungskonzept)
