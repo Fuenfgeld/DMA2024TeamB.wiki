@@ -1,10 +1,10 @@
 Planung
-
 - [Datenmanagementplan](https://github.com/Fuenfgeld/DMA2024TeamB/wiki/Datenmanagementplan)
+   - [inkl. FAIR Prinzipien](https://github.com/Fuenfgeld/DMA2024TeamB/wiki/Datenmanagementplan#34-data-sharing)
 - [Projektoutline und Studienziele](https://github.com/Fuenfgeld/DMA2024TeamB/wiki/Projektoutline-und-Studienziele)
 - [Datenschutzfolgeabschätzung](https://github.com/Fuenfgeld/DMA2024TeamB/wiki/Datenschutzfolgeabsch%C3%A4tzung)
 
-Datenerhebung
+Datengrundlage
 - [Quelldaten](https://github.com/Fuenfgeld/DMA2024TeamB/wiki/Quelldaten)
 
 Datenverarbeitung
