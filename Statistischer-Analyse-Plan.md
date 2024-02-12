@@ -24,10 +24,10 @@ Die folgenden Tabellen dienen als Orientierung für die statistische Analyse und
 |                           | Männlich            |        1 (9.1)                                 |
 | Marital Status            | Verheiratet         |       9 (81.8)                                  |
 |                           | Ledig              |        2 (18.2)                                |
-| Anzahl Komorbiditäten     | 0                  |                                         |
-|                           | 1                  |                                         |
-|                           | 2                  |                                         |
-|                           | 3 oder mehr         |                                         |
+| Anzahl Komorbiditäten     | 0                  |        8 (72.7)                                |
+|                           | 1                  |        1 (9.1)                                |
+|                           | 2                  |        2 (18.2)                                |
+|                           | 3 oder mehr         |       0 (0)                                 |
 |HER2 positive              |       |                                         |
 |HR positive                |       |                                         |
 |Tumor Stage                |  1     |                                         |
@@ -60,10 +60,10 @@ Die folgenden Tabellen dienen als Orientierung für die statistische Analyse und
 |                           | Männlich            |           1 (9.1)                 |        0 (0)                     |
 | Marital Status            | Verheiratet         |            6 (54.5)                |               3 (27.3)             |
 |                           | Ledig              |            2 (18.2)                 |            0 (0)                 |
-| Anzahl Komorbiditäten     | 0                  |           8 (72.7)                  |                            |
-|                           | 1                  |              0 (0)                |                           |
-|                           | 2                  |             0 (0)                 |                            |
-|                           | 3 oder mehr         |            0 (0)                  |                            |
+| Anzahl Komorbiditäten     | 0                  |           8 (72.7)                  |         0 (0)                   |
+|                           | 1                  |              0 (0)                |           1 (9.1)                |
+|                           | 2                  |             0 (0)                 |           2 (18.2)                 |
+|                           | 3 oder mehr         |            0 (0)                  |          0 (0)                  |
 |HER2 positive              |       |                                         |
 |HR positive                |       |                                         |
 |Tumor Stage                |  1     |                                         |
