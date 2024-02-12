@@ -86,18 +86,18 @@ Die folgenden Tabellen dienen als Orientierung für die statistische Analyse und
 | Vergleichsgruppen                  | mit Komorbidität| ohne Komorbidität| p-Wert |
 |------------------------------------|--------------------------------------------|----------------------------------------------|-----------------------------------------|
 |  | Mittelwert (QoL) ± STABW | Mittelwert (QoL) ± STABW | T-Tests/Mann-Whitney U-Tests |
-| QoL (erster nach Diagnose) | 0.87 (0.09) | 0.93 (0.09) | p= 0.228|
-| QoL (letzter dokumentierter) | 0.77 (0.09) | 0.84 (0.06) | p= 0.111|
-| QoL (Diff) | -0.1 (0.16) | -0.09 (0.11) | p= 0.899|
+| QoL (erster nach Diagnose) | 0.87 (0.09) | 0.89 (0.08) | p= 0.783|
+| QoL (letzter dokumentierter) | 0.77 (0.09) | 0.86 (0.07) | p= 0.180|
+| QoL (Diff) | -0.1 (0.16) | -0.03 (0.09) | p= 0.447|
 
 ### Tabelle 4: Altersbedingte QoL-Analyse
 
 | Vergleichsgruppen                      | Alter >=50 | Alter <50| p-Wert  |
 |----------------------------------------|-----------------------------|-------------------------------|-----------------------------------------|
 |                    | Mittelwert (QoL) ± STABW | Mittelwert (QoL) ± STABW | T-Tests/Mann-Whitney U-Tests |
-| QoL (erster nach Diagnose) | 0.89 (0.09) | 0.92 (0.09) | p=0.478 |
-| QoL (letzter dokumentierter) | 0.81 (0.12) | 0.81 (0.03)  | p=0.975 |
-| QoL (Diff) | -0.08 (0.16) | -0.11 (0.10)  | p= 0.597 |
+| QoL (erster nach Diagnose) | 0.90 (0.09) | 0.86 (0.08) | p=0.524 |
+| QoL (letzter dokumentierter) | 0.84 (0.12) | 0.82 (0.04)  | p=0.760 |
+| QoL (Diff) | -0.06 (0.15) | -0.04 (0.08)  | p= 0.820 |
 
 
 ### Tabelle 5: Ethnisch-bedingte QoL-Analyse
@@ -105,9 +105,9 @@ Die folgenden Tabellen dienen als Orientierung für die statistische Analyse und
 | Vergleichsgruppen                            | hispanisch | nicht-hispanisch | p-Wert|
 |----------------------------------------------|--------------------------------------|--------------------------------------------|-----------------------------------------|
 |  | Mittelwert (QoL, hispanisch) ± STABW | Mittelwert (QoL) ± STABW | T-Tests/Mann-Whitney U-Tests |
-| QoL (erster nach Diagnose) | 0.90 (0.10) | 0.91 (0.09) |p= 0.894 |
-| QoL (letzter dokumentierter) | 0.80 (0.10) |  0.82 (0.08)| p= 0.765|
-| QoL (Diff) | -0.10 (0.20) | -0.09 (0.10) | p= 0.924 |
+| QoL (erster nach Diagnose) | 0.90 (0.10) | 0.88 (0.08) |p= 0.752 |
+| QoL (letzter dokumentierter) | 0.80 (0.10) |  0.84 (0.09)| p= 0.645|
+| QoL (Diff) | -0.10 (0.20) | -0.04 (0.09) | p= 0.565 |
 
 
 ### Tabelle 6: Geschlechtsspezifische QoL-Analyse
@@ -115,18 +115,18 @@ Die folgenden Tabellen dienen als Orientierung für die statistische Analyse und
 | Vergleichsgruppen                            | Weiblich | Männlich | p-Wert |
 |----------------------------------------------|-----------------------------------|------------------------------------|-----------------------------------------|
 |              | Mittelwert (QoL) ± STABW | Mittelwert (QoL) ± STABW | T-Tests/Mann-Whitney U-Tests |
-| QoL (erster nach Diagnose) | 0.90 (0.09) | 1.00 (0.00) | p= 0.331 |
-| QoL (letzter dokumentierter) | 0.81 (0.08) | 0.90 (0.00)  | p= 0.304 |
-| QoL (Diff) | -0.09 (0.13) | -0.10 (0.00)  | p= 0.966|
+| QoL (erster nach Diagnose) | 0.87 (0.08) | 1.00 (0.00) | p= 0.182 |
+| QoL (letzter dokumentierter) | 0.82 (0.09) | 0.90 (0.00)  | p= 0.469 |
+| QoL (Diff) | -0.04 (0.13) | -0.10 (0.00)  | p= 0.703|
 
 ### Tabelle 7: Einfluss des Beziehungsstatus auf QoL
 
 | Vergleichsgruppen                                       | verheiratet | single| p-Wert|
 |--------------------------------------------------------|-----------------------------------|-------------------------------------|-----------------------------------------|
 |           | Mittelwert (QoL) ± STABW | Mittelwert (QoL) ± STABW | T-Tests/Mann-Whitney U-Tests |
-| QoL (erster nach Diagnose) | 0.91 (0.10) | 0.85 (0.05)  | p= 0.401 |
-| QoL (letzter dokumentierter) | 0.80 (0.07) | 0.90 (0.10)  | p= 0.125 |
-| QoL (Diff) | -0.11 (0.13) | 0.05 (0.05)  | p= 0.108 |
+| QoL (erster nach Diagnose) | 0.89 (0.09) | 0.85 (0.05)  | p= 0.635 |
+| QoL (letzter dokumentierter) | 0.81 (0.08) | 0.90 (0.10)  | p= 0.267 |
+| QoL (Diff) | -0.08 (0.12) | 0.05 (0.05)  | p= 0.233 |
 
 
 ### Tabelle 8: Einfluss von Chemotherapie auf QoL
@@ -134,18 +134,18 @@ Die folgenden Tabellen dienen als Orientierung für die statistische Analyse und
 | Vergleichsgruppen                       | mit Chemo | ohne Chemo| p-Wert |
 |-----------------------------------------|------------------------------------|--------------------------------------|-----------------------------------------|
 |            | Mittelwert (QoL) ± STABW | Mittelwert (QoL) ± STABW |T-Tests/Mann-Whitney U-Tests |
-| QoL (erster nach Diagnose) |  |  | |
-| QoL (letzter dokumentierter) |  |  | |
-| QoL (Diff) |  |  | |
+| QoL (erster nach Diagnose) | 1.00 (0.00) | 0.93 (0.09) | p=0.667|
+| QoL (letzter dokumentierter) | 0.70 (0.00) |  0.80 (0.08) | p=0.478 |
+| QoL (Diff) | -0.30 (0.00)| -0.13 (0.05) | p=0.130|
 
 ### Tabelle 9: Einfluss von zielgerichteten Therapie auf QoL
 
 | Vergleichsgruppen                       | mit zielger. Therapie | ohne zielger. Therapie | p-Wert |
 |-----------------------------------------|------------------------------------|--------------------------------------|-----------------------------------------|
 |            | Mittelwert (QoL) ± STABW | Mittelwert (QoL) ± STABW |T-Tests/Mann-Whitney U-Tests |
-| QoL (erster nach Diagnose) |  |  | |
-| QoL (letzter dokumentierter) |  |  | |
-| QoL (Diff) |  |  | |
+| QoL (erster nach Diagnose) | 0.93 (0.09) |1.00 (0.00)  |p=0.667 |
+| QoL (letzter dokumentierter) | 0.80 (0.08) |0.70 (0.00)  |p=0.478 |
+| QoL (Diff) | -0.13 (0.05)| -0.30 (0.00) |p=0.130 |
  
 
 ### Tabelle 10: Komorbiditäten
