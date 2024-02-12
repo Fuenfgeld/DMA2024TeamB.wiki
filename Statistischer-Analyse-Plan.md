@@ -50,20 +50,20 @@ Die folgenden Tabellen dienen als Orientierung für die statistische Analyse und
 
 ### Tabelle 2. Patientencharakteristika nach dem Komorbiditäts-Status
 
-| Patientenmerkmal          | Subkategorie       | Subgruppe mit Komorbidität (N (%) / MW +/- STABW) | Subgruppe ohne Komorbidität (N (%) / MW +/- STABW) |
+| Patientenmerkmal          | Subkategorie       | Subgruppe mit Komorbidität (N (%)) | Subgruppe ohne Komorbidität (N (%)) |
 |---------------------------|--------------------|-----------------------------|-----------------------------|
-| Alter bei Diagnose        | <50
-|                           | >=50               |                             |                             |
-| Ethnizität                | Nicht-Hispanisch    |                             |                             |
-|                           | Hispanisch          |                             |                             |
-| Geschlecht                | Weiblich            |                             |                             |
-|                           | Männlich            |                             |                             |
-| Marital Status            | Verheiratet         |                             |                             |
-|                           | Ledig              |                             |                             |
-| Anzahl Komorbiditäten     | 0                  |                             |                             |
-|                           | 1                  |                             |                             |
-|                           | 2                  |                             |                             |
-|                           | 3 oder mehr         |                             |                             |
+| Alter bei Diagnose        | <50                |             6 (54.5)               |          0 (0)                   |
+|                           | >=50               |             2 (18.2)                |           3 (27.3)                 |
+| Ethnizität                | Nicht-Hispanisch    |             8 (72.7)               |                1 (9.1)             |
+|                           | Hispanisch          |             0                |               2 (18.2)              |
+| Geschlecht                | Weiblich            |           7 (63.6)                  |                 3 (27.3)           |
+|                           | Männlich            |           1 (9.1)                 |        0 (0)                     |
+| Marital Status            | Verheiratet         |            6 (54.5)                |               3 (27.3)             |
+|                           | Ledig              |            2 (18.2)                 |            0 (0)                 |
+| Anzahl Komorbiditäten     | 0                  |                             |      8 (72.7)                      |
+|                           | 1                  |                             |       0 (0)                     |
+|                           | 2                  |                             |       0 (0)                     |
+|                           | 3 oder mehr         |                             |       0 (0)                     |
 |HER2 positive              |       |                                         |
 |HR positive                |       |                                         |
 |Tumor Stage                |  1     |                                         |
