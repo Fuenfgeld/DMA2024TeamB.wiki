@@ -105,9 +105,10 @@ Die folgenden Tabellen dienen als Orientierung für die statistische Analyse und
 | Vergleichsgruppen                            | hispanisch | nicht-hispanisch | p-Wert|
 |----------------------------------------------|--------------------------------------|--------------------------------------------|-----------------------------------------|
 |  | Mittelwert (QoL, hispanisch) ± STABW | Mittelwert (QoL) ± STABW | T-Tests/Mann-Whitney U-Tests |
-| QoL (erster nach Diagnose) |  |  | |
-| QoL (letzter dokumentierter) |  |  | |
-| QoL (Diff) |  |  | |
+| QoL (erster nach Diagnose) | 0.90 (0.10) | 0.91 (0.09) |p= 0.894 |
+| QoL (letzter dokumentierter) | 0.80 (0.10) |  0.82 (0.08)| p= 0.765|
+| QoL (Diff) | -0.10 (0.20) | -0.09 (0.10) | p= 0.924 |
+
 
 ### Tabelle 6: Geschlechtsspezifische QoL-Analyse
 
