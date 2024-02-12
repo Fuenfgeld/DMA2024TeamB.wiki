@@ -115,11 +115,21 @@ Die folgenden Tabellen dienen als Orientierung für die statistische Analyse und
 | Vergleichsgruppen                            | Weiblich | Männlich | p-Wert |
 |----------------------------------------------|-----------------------------------|------------------------------------|-----------------------------------------|
 |              | Mittelwert (QoL) ± STABW | Mittelwert (QoL) ± STABW | T-Tests/Mann-Whitney U-Tests |
-| QoL (erster nach Diagnose) |  |  | |
-| QoL (letzter dokumentierter) |  |  | |
-| QoL (Diff) |  |  | |
+| QoL (erster nach Diagnose) | 0.90 (0.09) | 1.00 (0.00) | p= 0.331 |
+| QoL (letzter dokumentierter) | 0.81 (0.08) | 0.90 (0.00)  | p= 0.304 |
+| QoL (Diff) | -0.09 (0.13) | -0.10 (0.00)  | p= 0.966|
 
-### Tabelle 7: Einfluss von Chemotherapie auf QoL
+### Tabelle 7: Einfluss des Beziehungsstatus auf QoL
+
+| Vergleichsgruppen                                       | verheiratet | single| p-Wert|
+|--------------------------------------------------------|-----------------------------------|-------------------------------------|-----------------------------------------|
+|           | Mittelwert (QoL) ± STABW | Mittelwert (QoL) ± STABW | T-Tests/Mann-Whitney U-Tests |
+| QoL (erster nach Diagnose) | 0.91 (0.10) | 0.85 (0.05)  | p= 0.401 |
+| QoL (letzter dokumentierter) | 0.80 (0.07) | 0.90 (0.10)  | p= 0.125 |
+| QoL (Diff) | -0.11 (0.13) | 0.05 (0.05)  | p= 0.108 |
+
+
+### Tabelle 8: Einfluss von Chemotherapie auf QoL
 
 | Vergleichsgruppen                       | mit Chemo | ohne Chemo| p-Wert |
 |-----------------------------------------|------------------------------------|--------------------------------------|-----------------------------------------|
@@ -128,7 +138,7 @@ Die folgenden Tabellen dienen als Orientierung für die statistische Analyse und
 | QoL (letzter dokumentierter) |  |  | |
 | QoL (Diff) |  |  | |
 
-### Tabelle 8: Einfluss von zielgerichteten Therapie auf QoL
+### Tabelle 9: Einfluss von zielgerichteten Therapie auf QoL
 
 | Vergleichsgruppen                       | mit zielger. Therapie | ohne zielger. Therapie | p-Wert |
 |-----------------------------------------|------------------------------------|--------------------------------------|-----------------------------------------|
@@ -137,14 +147,6 @@ Die folgenden Tabellen dienen als Orientierung für die statistische Analyse und
 | QoL (letzter dokumentierter) |  |  | |
 | QoL (Diff) |  |  | |
  
-### Tabelle 9: Einfluss nicht-Krebs-bedingter Medikamente auf QoL
-
-| Vergleichsgruppen                                       | mit Med | ohne Med| p-Wert|
-|--------------------------------------------------------|-----------------------------------|-------------------------------------|-----------------------------------------|
-|           | Mittelwert (QoL) ± STABW | Mittelwert (QoL) ± STABW | T-Tests/Mann-Whitney U-Tests |
-| QoL (erster nach Diagnose) |  |  | |
-| QoL (letzter dokumentierter) |  |  | |
-| QoL (Diff) |  |  | |
 
 ### Tabelle 10: Komorbiditäten
 
