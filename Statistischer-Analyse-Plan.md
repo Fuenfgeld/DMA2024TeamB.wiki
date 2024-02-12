@@ -86,9 +86,9 @@ Die folgenden Tabellen dienen als Orientierung für die statistische Analyse und
 | Vergleichsgruppen                  | mit Komorbidität| ohne Komorbidität| p-Wert |
 |------------------------------------|--------------------------------------------|----------------------------------------------|-----------------------------------------|
 |  | Mittelwert (QoL) ± STABW | Mittelwert (QoL) ± STABW | T-Tests/Mann-Whitney U-Tests |
-| QoL (erster nach Diagnose) |  |  | |
-| QoL (letzter dokumentierter) |  |  | |
-| QoL (Diff) |  |  | |
+| QoL (erster nach Diagnose) | 0.87 (0.09) | 0.93 (0.09) | p= 0.228|
+| QoL (letzter dokumentierter) | 0.77 (0.09) | 0.84 (0.06) | p= 0.111|
+| QoL (Diff) | -0.1 (0.16) | -0.09 (0.11) | p= 0.899|
 
 ### Tabelle 4: Altersbedingte QoL-Analyse
 
