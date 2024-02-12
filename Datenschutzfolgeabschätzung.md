@@ -38,6 +38,8 @@ Zwecks Übung wurden folgende Überlegungen zur Anonymisierung und Aggregation s
 
 - Aggregation von Informationen: Ersetzen des Geburtsdatums durch Alterskategorien, z.B. 40-45 Jahre, 45-50 Jahre usw.
 
+Detailierte Informationen zum Anonymisierungsprozess sind unter [Anonymisierung](https://github.com/Fuenfgeld/DMA2024TeamB/wiki/Anonymisierung) dokumentiert.
+
 ### Zugriff
 Alle in diesem [GitHub-Repository](https://github.com/Fuenfgeld/DMA2024TeamB) enthaltenen Informationen, inklusive der Quelldaten, sind öffentlich zugänglich.
 
