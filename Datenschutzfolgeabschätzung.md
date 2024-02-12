@@ -34,7 +34,8 @@ Da es sich in unserem Projekt um synthetische Daten handelt, werden die Quelldat
 
 Zwecks Übung wurden folgende Überlegungen zur Anonymisierung und Aggregation sensibler Informationen im [ETL-Prozess](https://github.com/Fuenfgeld/DMA2024TeamB/wiki/ETL%E2%80%90Prozess) durchgeführt: 
 - Im Sinne der Datenminimierung werden nur die für die Beantwortung der Forschungsfrage relevanten personenbezogenen Informationen aus der Quelldatendatenbank in die Data Warehouse-Datenbank überführt.
-- Pseudoanonymisierung: Ersetzten der Synthea™ Patienten-ID durch eine zufällige, fortlaufende Studien-ID. (LINK COLAB-BOOK)
+- Pseudoanonymisierung: Ersetzten der Synthea™ Patienten-ID und der Primärtumor-ID durch eine kryptografische Hash-FUnktion. Im folgenden COLAB-BOOK ist der Anonymisierungsprozess für die Patienten-IDs beschrieben: [Anonymisierung_PatientID](https://github.com/Fuenfgeld/DMA2024TeamB/blob/main/Code/Datawarehouse_TeamB_V2_20240204.ipynb#Anonymisierung) und der für die Primärtumor-IDs: [Anonymisierung_Primary_Tumor_ID](https://github.com/Fuenfgeld/DMA2024TeamB/blob/main/Code/Datawarehouse_TeamB_V2_20240204.ipynb#Anonymisierung)
+
 - Aggregation von Informationen: Ersetzen des Geburtsdatums durch Alterskategorien, z.B. 40-45 Jahre, 45-50 Jahre usw.
 
 ### Zugriff
