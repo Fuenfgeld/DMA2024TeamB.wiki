@@ -24,7 +24,6 @@ Die folgenden Tabellen dienen als Orientierung für die statistische Analyse und
 |                           | Männlich            |        1 (9.1)                                 |
 | Marital Status            | Verheiratet         |       9 (81.8)                                  |
 |                           | Ledig              |        2 (18.2)                                |
-|                           | Unbekannt          |                                         |
 | Anzahl Komorbiditäten     | 0                  |                                         |
 |                           | 1                  |                                         |
 |                           | 2                  |                                         |
@@ -53,18 +52,8 @@ Die folgenden Tabellen dienen als Orientierung für die statistische Analyse und
 
 | Patientenmerkmal          | Subkategorie       | Subgruppe mit Komorbidität (N (%) / MW +/- STABW) | Subgruppe ohne Komorbidität (N (%) / MW +/- STABW) |
 |---------------------------|--------------------|-----------------------------|-----------------------------|
-| Alter bei Diagnose        | 20-29              |                             |                             |
-|                           | 30-39              |                             |                             |
-|                           | 40-49              |                             |                             |
-|                           | 50-59              |                             |                             |
-|                           | 60-69              |                             |                             |
-|                           | >=70               |                             |                             |
-|                           | Mittelwert (STABW)  |                             |                             |
-|                           | Range (min, max)    |                             |                             |
-|                           | Fehlend            |                             |                             |
-| Alter beim Studieneinschluss | Mittelwert (STABW)  |                             |                             |
-|                           | Range (min, max)    |                             |                             |
-|                           | Fehlend            |                             |                             |
+| Alter bei Diagnose        | <50
+|                           | >=50               |                             |                             |
 | Ethnizität                | Nicht-Hispanisch    |                             |                             |
 |                           | Hispanisch          |                             |                             |
 | Geschlecht                | Weiblich            |                             |                             |
@@ -89,8 +78,8 @@ Die folgenden Tabellen dienen als Orientierung für die statistische Analyse und
 |                           | Nein               |                             |                             |
 | Andere Krebstherapie erhalten | Ja              |                             |                             |
 |                           | Nein               |                             |                             |
-| Sonstige Medikation       | Ja                 |                             |                             |
-|                           | Nein               |                             |                             |
+| Sonstige Medikation       | Ja                 |        0 (0)                    |                 0 (0)            |
+|                           | Nein               |       11 (100)                      |          11 (100)                   |
 
 ### Tabelle 3: Primäres Studienziel - Einfluss von Komorbiditäten auf QoL
 
