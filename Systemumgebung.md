@@ -18,7 +18,7 @@ Zum Zeitpunkt des Projekts wurde die Programmiersprache [Python](https://www.pyt
 
 |Paket 	|Version 	|Verwendung|
 |---      |---       |---   |
-|sqlite3 	|2.6.0	| Datenbankinteraktion (z.B. Anbindung, Änderung, Operationen)|
+|sqlite3 	|3.45.1	| Datenbankinteraktion (z.B. Anbindung, Änderung, Operationen)|
 |pandas 	|1.5.3 	| Datenanalyse, Data Wrangling, Einlesen von csv-Dateien|
 |pandasql       |na    | Python-Bibliothek, die eine SQL-Schnittstelle für Pandas-DataFrames bereitstellt|
 |google.colab 	|na	| Zum Mounten von Google-Drive-Ordnern und Verzeichnissen|
