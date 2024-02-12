@@ -11,6 +11,7 @@
 **Datenverarbeitung**
 - [Erstellung-Quelldatenbank](https://github.com/Fuenfgeld/DMA2024TeamB/wiki/Erstellung-Quelldatenbank)
 - [ETL-Prozess](https://github.com/Fuenfgeld/DMA2024TeamB/wiki/ETL%E2%80%90Prozess)
+- [Anonymisierung](https://github.com/Fuenfgeld/DMA2024TeamB/wiki/Anonymisierung)
 
 **Datenanalyse**
 - [Statistischer Analyse Plan](https://github.com/Fuenfgeld/DMA2024TeamB/wiki/Statistischer-Analyse-Plan)
