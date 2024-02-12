@@ -43,8 +43,8 @@ Die folgenden Tabellen dienen als Orientierung für die statistische Analyse und
 |                           | Nein               |                                         |
 | Andere Krebstherapie erhalten | Ja              |                                         |
 |                           | Nein               |                                         |
-| Sonstige Medikation       | Ja                 |                                         |
-|                           | Nein               |                                         |
+| Sonstige Medikation       | Ja                 |              0 (0)                           |
+|                           | Nein               |            11 (100)                             |
 
 
 
