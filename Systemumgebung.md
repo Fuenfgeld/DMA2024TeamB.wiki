@@ -18,11 +18,11 @@ Zum Zeitpunkt des Projekts wurde die Programmiersprache [Python](https://www.pyt
 
 |Paket 	|Version 	|Verwendung|
 |---      |---       |---   |
-|sqlite3 	|??? 	| Datenbankinteraktion (z.B. Anbindung, Änderung, Operationen)|
-|pandas 	|??? 	| Datenanalyse, Data Wrangling, Einlesen von csv-Dateien|
-|pandasql       |???    | Python-Bibliothek, die eine SQL-Schnittstelle für Pandas-DataFrames bereitstellt|
-|google.colab 	|???	| Zum Mounten von Google-Drive-Ordnern und Verzeichnissen|
-|matplotlib     |???    | Graphische Darstellung von Ergebnissen|
-|numpy          |???    | Datenverarbeitung außerhalb SQLite|
-|seaborn        |???    | Graphische Darstellung von Ergebnissen
+|sqlite3 	|2.6.0	| Datenbankinteraktion (z.B. Anbindung, Änderung, Operationen)|
+|pandas 	|1.5.3 	| Datenanalyse, Data Wrangling, Einlesen von csv-Dateien|
+|pandasql       |na    | Python-Bibliothek, die eine SQL-Schnittstelle für Pandas-DataFrames bereitstellt|
+|google.colab 	|na	| Zum Mounten von Google-Drive-Ordnern und Verzeichnissen|
+|matplotlib     |3.7.1   | Graphische Darstellung von Ergebnissen|
+|numpy          |1.23.5   | Datenverarbeitung außerhalb SQLite|
+|seaborn        |0.12.2    | Graphische Darstellung von Ergebnissen
 
