@@ -92,12 +92,13 @@ Die folgenden Tabellen dienen als Orientierung für die statistische Analyse und
 
 ### Tabelle 4: Altersbedingte QoL-Analyse
 
-| Vergleichsgruppen                      | Alter < 70 | Alter >=70| p-Wert  |
+| Vergleichsgruppen                      | Alter >=50 | Alter <50| p-Wert  |
 |----------------------------------------|-----------------------------|-------------------------------|-----------------------------------------|
 |                    | Mittelwert (QoL) ± STABW | Mittelwert (QoL) ± STABW | T-Tests/Mann-Whitney U-Tests |
-| QoL (erster nach Diagnose) |  |  | |
-| QoL (letzter dokumentierter) |  |  | |
-| QoL (Diff) |  |  | |
+| QoL (erster nach Diagnose) | 0.89 (0.09) | 0.92 (0.09) | p=0.478 |
+| QoL (letzter dokumentierter) | 0.81 (0.12) | 0.81 (0.03)  | p=0.975 |
+| QoL (Diff) | -0.08 (0.16) | -0.11 (0.10)  | p= 0.597 |
+
 
 ### Tabelle 5: Ethnisch-bedingte QoL-Analyse
 
