@@ -50,7 +50,7 @@ Die folgenden Tabellen dienen als Orientierung für die statistische Analyse und
 
 ### Tabelle 2. Patientencharakteristika nach dem Komorbiditäts-Status
 
-| Patientenmerkmal          | Subkategorie       | Subgruppe mit Komorbidität (N (%)) | Subgruppe ohne Komorbidität (N (%)) |
+| Patientenmerkmal          | Subkategorie       | Subgruppe ohne Komorbidität (N (%)) | Subgruppe mit Komorbidität (N (%)) |
 |---------------------------|--------------------|-----------------------------|-----------------------------|
 | Alter bei Diagnose        | <50                |             6 (54.5)               |          0 (0)                   |
 |                           | >=50               |             2 (18.2)                |           3 (27.3)                 |
@@ -60,10 +60,10 @@ Die folgenden Tabellen dienen als Orientierung für die statistische Analyse und
 |                           | Männlich            |           1 (9.1)                 |        0 (0)                     |
 | Marital Status            | Verheiratet         |            6 (54.5)                |               3 (27.3)             |
 |                           | Ledig              |            2 (18.2)                 |            0 (0)                 |
-| Anzahl Komorbiditäten     | 0                  |                             |      8 (72.7)                      |
-|                           | 1                  |                             |       0 (0)                     |
-|                           | 2                  |                             |       0 (0)                     |
-|                           | 3 oder mehr         |                             |       0 (0)                     |
+| Anzahl Komorbiditäten     | 0                  |           8 (72.7)                  |                            |
+|                           | 1                  |              0 (0)                |                           |
+|                           | 2                  |             0 (0)                 |                            |
+|                           | 3 oder mehr         |            0 (0)                  |                            |
 |HER2 positive              |       |                                         |
 |HR positive                |       |                                         |
 |Tumor Stage                |  1     |                                         |
