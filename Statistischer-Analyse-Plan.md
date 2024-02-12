@@ -14,26 +14,16 @@ Die folgenden Tabellen dienen als Orientierung für die statistische Analyse und
 
 ### Tabelle 1. Patienten Charakteristika
 
-| Patientenmerkmal          | Subkategorie       | N (%) / Mittelwert (STABW)                           |
+| Patientenmerkmal          | Subkategorie       | N (%)                            |
 |---------------------------|--------------------|-----------------------------------------|
-| Alter bei Diagnose        | 20-29              |                     |
-|                           | 30-39              |                                         |
-|                           | 40-49              |                                         |
-|                           | 50-59              |                                         |
-|                           | 60-69              |                                         |
-|                           | >=70               |                                         |
-|                           | Mittelwert (STABW)  |                      |
-|                           | Range (min, max)    |                                         |
-|                           | Fehlend            |                                         |
-| Alter beim Studieneinschluss | Mittelwert (STABW)  |                     |
-|                           | Range (min, max)    |                                         |
-|                           | Fehlend            |                                         |
-| Ethnizität                | Nicht-Hispanisch    |                                         |
-|                           | Hispanisch          |                                         |
-| Geschlecht                | Weiblich            |                                         |
-|                           | Männlich            |                                         |
-| Marital Status            | Verheiratet         |                                         |
-|                           | Ledig              |                                         |
+| Alter bei Diagnose        | <50             |        6 (54.5)                                 |
+|                           | >=50               |      5 (45.5)                                   |
+| Ethnizität                | Nicht-Hispanisch    |      9 (81.8)                                   |
+|                           | Hispanisch          |       2 (18.2)                                  |
+| Geschlecht                | Weiblich            |        10 (90.9)                                 |
+|                           | Männlich            |        1 (9.1)                                 |
+| Marital Status            | Verheiratet         |       9 (81.8)                                  |
+|                           | Ledig              |        2 (18.2)                                |
 |                           | Unbekannt          |                                         |
 | Anzahl Komorbiditäten     | 0                  |                                         |
 |                           | 1                  |                                         |
