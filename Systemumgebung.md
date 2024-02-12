@@ -1,5 +1,5 @@
 ##  ALlgemeines
-Die einzelen Schritte dieses Projektes wurden mit verschiedener Software und in der Programmiersprache <a href="https://www.python.org/" rel="nofollow">Python</a> sowie mit SQL Commands durchgeführt. 
+Die einzelnen Schritte dieses Projektes wurden mit verschiedener Software und in der Programmiersprache <a href="https://www.python.org/" rel="nofollow">Python</a> sowie mit SQL Commands durchgeführt. 
 
 Die gemeinsame Arbeitsumgebung für die Entwicklung und Versionierung der Codes erfolgte über das [GitHub-System](https://github.com/Fuenfgeld/DMA2024TeamB/tree/main) mithilfe von Branches und push und pull Requests via GitHub Desktop Client.
 
@@ -20,9 +20,8 @@ Zum Zeitpunkt des Projekts wurde die Programmiersprache [Python](https://www.pyt
 |---      |---       |---   |
 |sqlite3 	|3.45.1	| Datenbankinteraktion (z.B. Anbindung, Änderung, Operationen)|
 |pandas 	|1.5.3 	| Datenanalyse, Data Wrangling, Einlesen von csv-Dateien|
-|pandasql       |na    | Python-Bibliothek, die eine SQL-Schnittstelle für Pandas-DataFrames bereitstellt|
 |google.colab 	|na	| Zum Mounten von Google-Drive-Ordnern und Verzeichnissen|
 |matplotlib     |3.7.1   | Graphische Darstellung von Ergebnissen|
 |numpy          |1.23.5   | Datenverarbeitung außerhalb SQLite|
-|seaborn        |0.12.2    | Graphische Darstellung von Ergebnissen
+|seaborn        |0.12.2    | Graphische Darstellung von Ergebnissen|
 
