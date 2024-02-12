@@ -14,7 +14,7 @@ gespeichert und sind über GitHub frei zugänglich. Weshalb es unbedenklich ist 
 Die Rohdaten werden im Skript ["teamb_import_csv_into_sql.ipynb"](https://github.com/Fuenfgeld/DMA2024TeamB/blob/main/Code/teamb_import_csv_into_sql.ipynb) weiter verabeitet. Als Datenbankmanagementsystem wurde [sqlite](https://www.sqlite.org/index.html) in der Version 3.45.1 verwendet. 
 
 ## Pakete und unterstützende Software
-Zum Zeitpunkt des Projekts wurde die Programmiersprache [Python](https://www.python.org/) in der Version ??? verwendet. Die genutzten Python-Pakete und die Python-Version sind in der nachfolgenden Tabelle gelistet:
+Zum Zeitpunkt des Projekts wurde die Programmiersprache [Python](https://www.python.org/) in der Version 3.10.12 verwendet. Die genutzten Python-Pakete und die Python-Version sind in der nachfolgenden Tabelle gelistet:
 
 |Paket 	|Version 	|Verwendung|
 |---      |---       |---   |
