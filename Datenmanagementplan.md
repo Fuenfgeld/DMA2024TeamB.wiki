@@ -45,12 +45,12 @@ Ergebnisse | Tabellen, Abbildungen | .csv, .png
    -  Import der [Quelldaten](https://github.com/Fuenfgeld/DMA2024TeamB/wiki/Quelldaten) im csv-Format in eine [SQLite-Datenbank](https://github.com/Fuenfgeld/DMA2024TeamB/blob/main/Code/teamb_import_csv_into_sql.ipynb)
 - Strukturiertes festlegen des [ETL Prozess](https://github.com/Fuenfgeld/DMA2024TeamB/wiki/ETL%E2%80%90Prozess): 
   -  Das Data Warehouse wurde mittels SQL Commands erstellt und in ein [Pyton-skript](https://github.com/Fuenfgeld/DMA2024TeamB/blob/main/Code/Datawarehouse_TeamB_V2_20240204.ipynb) eingearbeitet. 
-  -  Verschiedene Schritte der [Pseudonymisierung](https://github.com/Fuenfgeld/DMA2024TeamB/wiki/Datenschutzfolgeabsch%C3%A4tzung#anonymisierung--pseudonymisierung)
+  -  Verschiedene Schritte der [Pseudonymisierung (Kapitel DSFA)](https://github.com/Fuenfgeld/DMA2024TeamB/wiki/Datenschutzfolgeabsch%C3%A4tzung#anonymisierung--pseudonymisierung) und [Anonymierung](https://github.com/Fuenfgeld/DMA2024TeamB/wiki/Anonymisierung)
 
 **Analyse der Daten:**
 - [Explorative Datenanalyse (EDA)](https://github.com/Fuenfgeld/DMA2024TeamB/blob/main/Code/EDA_template_teamb.ipynb) zur Analyse der Datenqualität 
 - [Statistischer Analyse Plan](https://github.com/Fuenfgeld/DMA2024TeamB/wiki/Statistischer-Analyse-Plan) 
-- Beantwortung der Forschungsfrage ([Ergebnisse](Link folg))
+- Beantwortung der Forschungsfrage -> [Datenanalyse und Resultate](https://github.com/Fuenfgeld/DMA2024TeamB/wiki/Datenanalyse-und-Resultate)
 
 ### C. Massnahmen zur Qualitätssicherung
 
