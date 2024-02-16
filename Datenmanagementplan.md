@@ -76,6 +76,7 @@ Die Organisation der Dateien innerhalb des öffentlichen [GitHub Repository](htt
 
 ## 3. Datendokumentation und Metadaten erstellen
 Die Dokumentation der Daten und Datenverarbeitung erfolgt im öffentlichen [Wiki](https://github.com/Fuenfgeld/DMA2024TeamB/wiki) des GitHub Repositories.
+Angaben zur [Systemumgebung](https://github.com/Fuenfgeld/DMA2024TeamB/wiki/Systemumgebung) sind im Wiki hinterlegt.
 
 ## 4. Data Sharing
 
