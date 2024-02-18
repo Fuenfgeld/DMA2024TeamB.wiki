@@ -8,6 +8,10 @@ Die Daten werden durch Diagramme, v.a. in Form von Boxplots visualisiert, um Unt
 
 Die statistische Analyse wird es ermöglichen, Forschungsfragen zu beantworten und formulierten Hypothesen zu prüfen. Die sorgfältige Anwendung statistischer Methoden wird eine fundierte Grundlage für die Ableitung von Erkenntnissen und die Formulierung von Empfehlungen schaffen.
 
+Alle Analysen orientieren sich an den Studienzielen und den vorab definierten Subgruppen.
+Diese Informationen können unter dem Kapitel [Projektoutline und Studienziele](https://github.com/Fuenfgeld/DMA2024TeamB/wiki/Projektoutline-und-Studienziele) eingesehen werden.
+
+
 # Tabellen
 
 Die folgenden Tabellen dienen als Orientierung für die statistische Analyse und zur Definition notwendiger Variablen, die aus dem Quelldatensatz extrahiert und ggf. transformiert werden müssen.
