@@ -202,3 +202,5 @@ Die folgenden Tabellen dienen als Orientierung für die statistische Analyse und
 
 
 # Abbildungen
+
+Die Ergebnisse sollen in Form von Boxplots visualisiert werden.
