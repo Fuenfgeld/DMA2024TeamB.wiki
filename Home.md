@@ -18,3 +18,5 @@ Insgesamt wurden alle Prozesse eines Datenmanagemet-Projekt simuliert und erarbe
 Die Forschungsfrage dieses Projektes befasst sich mit der Auswirkungen von Komorbiditäten auf die Lebensqualität von Brustkrebspatientinnen und Patienten.
 
 Die vollständige Dokumentation dieses Projektes ist in diesem Wiki hinterlegt.
+
+![PRECISE-BC](/Daten/PRECISE-BC.jpg)
