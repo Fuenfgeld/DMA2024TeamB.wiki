@@ -203,3 +203,5 @@ Auf Basis des vor der Analyse aufgestellten [Statistischen Analyse Plans](https:
 
 
 # Abbildungen
+
+![](https://github.com/Fuenfgeld/DMA2024TeamB/blob/c42f5d8da074f4c019d10e75afa74c3be96cdbc8/boxplot_tt.png)
