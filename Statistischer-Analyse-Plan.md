@@ -16,7 +16,9 @@ Diese Informationen können unter dem Kapitel [Projektoutline und Studienziele](
 
 Die folgenden Tabellen dienen als Orientierung für die statistische Analyse und zur Definition notwendiger Variablen, die aus dem Quelldatensatz extrahiert und ggf. transformiert werden müssen.
 
+
 ### Tabelle 1. Patienten Charakteristika
+Die Tabelle gibt einen Überblick über verschiedene Patientenmerkmale und deren Verteilung in den definierten Subkategorien.
 
 | Patientenmerkmal          | Subkategorie       | N (%)                            |
 |---------------------------|--------------------|-----------------------------------------|
@@ -53,6 +55,7 @@ Die folgenden Tabellen dienen als Orientierung für die statistische Analyse und
 
 
 ### Tabelle 2. Patientencharakteristika nach dem Komorbiditäts-Status
+Diese Tabelle analysiert die Patientenmerkmale in Bezug auf den Komorbiditäts-Status und unterteilt die Daten in Subgruppen entsprechend des Vorhandenseins von Komorbiditäten.
 
 | Patientenmerkmal          | Subkategorie       | Subgruppe ohne Komorbidität (N (%)) | Subgruppe mit Komorbidität (N (%)) |
 |---------------------------|--------------------|-----------------------------|-----------------------------|
@@ -86,6 +89,7 @@ Die folgenden Tabellen dienen als Orientierung für die statistische Analyse und
 |                           | Nein               |                            |                                |
 
 ### Tabelle 3: Primäres Studienziel - Einfluss von Komorbiditäten auf QoL
+Die Tabelle untersucht den Einfluss von Komorbiditäten auf die Lebensqualität (QoL) und verwendet Mann-Whitney U-Tests für den Vergleich.
 
 | Vergleichsgruppen                  | mit Komorbidität| ohne Komorbidität| p-Wert |
 |------------------------------------|--------------------------------------------|----------------------------------------------|-----------------------------------------|
@@ -96,6 +100,7 @@ Die folgenden Tabellen dienen als Orientierung für die statistische Analyse und
 
 
 ### Tabelle 4: Altersbedingte QoL-Analyse
+Hier wird die Lebensqualität in Bezug auf verschiedene Altersgruppen analysiert, wobei Mann-Whitney U-Tests verwendet werden.
 
 | Vergleichsgruppen                      | Alter >=50 | Alter <50| p-Wert  |
 |----------------------------------------|-----------------------------|-------------------------------|-----------------------------------------|
@@ -106,6 +111,7 @@ Die folgenden Tabellen dienen als Orientierung für die statistische Analyse und
 
 
 ### Tabelle 5: Ethnisch-bedingte QoL-Analyse
+Die Tabelle betrachtet die Lebensqualität in Bezug auf Ethnizität und verwendet Mann-Whitney U-Tests für den Vergleich.
 
 | Vergleichsgruppen                            | hispanisch | nicht-hispanisch | p-Wert|
 |----------------------------------------------|--------------------------------------|--------------------------------------------|-----------------------------------------|
@@ -115,6 +121,7 @@ Die folgenden Tabellen dienen als Orientierung für die statistische Analyse und
 | QoL (Diff) |  |  | |
 
 ### Tabelle 6: Geschlechtsspezifische QoL-Analyse
+In dieser Tabelle erfolgt die Analyse der Lebensqualität in Abhängigkeit des Geschlechts, wobei Mann-Whitney U-Tests angewendet werden.
 
 | Vergleichsgruppen                            | Weiblich | Männlich | p-Wert |
 |----------------------------------------------|-----------------------------------|------------------------------------|-----------------------------------------|
@@ -126,6 +133,7 @@ Die folgenden Tabellen dienen als Orientierung für die statistische Analyse und
 
 
 ### Tabelle 7: Einfluss des Beziehungsstatus auf QoL
+Die Tabelle untersucht den Einfluss des Beziehungsstatus auf die Lebensqualität mit Hilfe von Mann-Whitney U-Tests.
 
 | Vergleichsgruppen                                       | verheiratet | single| p-Wert|
 |--------------------------------------------------------|-----------------------------------|-------------------------------------|-----------------------------------------|
@@ -136,6 +144,7 @@ Die folgenden Tabellen dienen als Orientierung für die statistische Analyse und
 
 
 ### Tabelle 8: Einfluss von Chemotherapie auf QoL
+Hier wird analysiert, wie sich die Lebensqualität in Abhängigkeit von der Durchführung von Chemotherapie verändert, wobei Mann-Whitney U-Tests verwendet werden.
 
 | Vergleichsgruppen                       | mit Chemo | ohne Chemo| p-Wert |
 |-----------------------------------------|------------------------------------|--------------------------------------|-----------------------------------------|
@@ -146,6 +155,7 @@ Die folgenden Tabellen dienen als Orientierung für die statistische Analyse und
 
 
 ### Tabelle 9: Einfluss von zielgerichteten Therapie auf QoL
+Die Tabelle untersucht den Einfluss von zielgerichteten Therapien auf die Lebensqualität unter Verwendung von Mann-Whitney U-Tests.
 
 | Vergleichsgruppen                       | mit zielger. Therapie | ohne zielger. Therapie | p-Wert |
 |-----------------------------------------|------------------------------------|--------------------------------------|-----------------------------------------|
@@ -155,6 +165,7 @@ Die folgenden Tabellen dienen als Orientierung für die statistische Analyse und
 | QoL (Diff) |  |  | |
  
 ### Tabelle 10: Komorbiditäten
+Diese Tabelle gibt einen Überblick über die Verteilung von verschiedenen Komorbiditäten in der Stichprobe.
 
 | Komorbiditäten     | N (%)                 |    
 |--------------------------------------------------------|-----------------------------------|
@@ -166,7 +177,12 @@ Die folgenden Tabellen dienen als Orientierung für die statistische Analyse und
 |    Myocardial Infarction                       |        |   
 |    History of myocardial infarction (situation)  |        |    
 
+
+
 ### Tabelle 11: Chemotherapien
+Tabellen 11-13: Detailanalysen zu Chemotherapien, Zielgerichteten Tumortherapien, und Sonstiger Medikation
+Diese Tabellen analysieren die Verteilung von spezifischen Therapien und Medikationen in der Stichprobe.
+
 
 | Chemotherapien     | N (%)                 |    
 |--------------------------------------------------------|-----------------------------------|
