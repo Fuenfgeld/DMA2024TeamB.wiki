@@ -19,4 +19,4 @@ Die Forschungsfrage dieses Projektes befasst sich mit der Auswirkungen von Komor
 
 Die vollständige Dokumentation dieses Projektes ist in diesem Wiki hinterlegt.
 
-[PRECISE-BC](/Daten/PRECISE-BC.jpg)
+!(/Daten/PRECISE-BC.jpg)
