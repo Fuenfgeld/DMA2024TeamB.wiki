@@ -34,7 +34,7 @@ Auf Basis des vor der Analyse aufgestellten [Statistischen Analyse Plans](https:
 |Tumor Stage                |  1     |              0 (0)                           |
 |                           |  2     |               2 (40)                          |
 |                           |  3     |               3 (60)                          |
-|                           |  Fehlend     |                                         |
+|                           |  Fehlend     |             0 (0)                            |
 |Nodal Status               |  N0     |             1 (20)                            |
 |                           |  N1     |              1 (20)                           |
 |                           |  N2     |              0 (0)                           |
