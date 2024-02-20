@@ -40,10 +40,10 @@ Auf Basis des vor der Analyse aufgestellten [Statistischen Analyse Plans](https:
 |                           |  N2     |              0 (0)                           |
 |                           |  N3     |              2 (40)                           |
 |                           |  Fehlend     |         1 (20)                                |
-| Chemotherapie erhalten    | Ja                 |                                         |
-|                           | Nein               |                                         |
-| Andere Krebstherapie erhalten | Ja              |                                         |
-|                           | Nein               |                                         |
+| Chemotherapie erhalten    | Ja                 |         4 (36.4)                               |
+|                           | Nein               |          7 (63.6)                               |
+| Andere Krebstherapie erhalten | Ja              |          4 (36.4)                              |
+|                           | Nein               |           7 (63.6)                              |
 | Sonstige Medikation       | Ja                 |              0 (0)                           |
 |                           | Nein               |            11 (100)                             |
 
