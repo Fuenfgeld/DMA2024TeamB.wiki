@@ -11,7 +11,7 @@ Ein wesentlicher Teil des Codes besteht darin, die Bibliothek "pandas-profiling"
 
 # Ergebnisse
 
-Auf Basis des vor der Analyse aufgestellten [Statistischen Analyse Plans](https://github.com/Fuenfgeld/DMA2024TeamB/wiki/Statistischer-Analyse-Plan) wurden mit Hilfe des EDA Codes die im Folgenden dargestellten Tabellen generiert.
+Auf Basis des vor der Analyse aufgestellten [Statistischen Analyse Plans](https://github.com/Fuenfgeld/DMA2024TeamB/wiki/Statistischer-Analyse-Plan) wurden mit Hilfe des [EDA Codes](https://github.com/Fuenfgeld/DMA2024TeamB/blob/b76c5b80116c256bee6e833039f69c1eca1dbed5/Code/final_EDA_TeamB_Precise_BC.ipynb) die im Folgenden dargestellten Tabellen und Grafiken generiert.
 
 ### Tabelle 1. Patienten Charakteristika
 
