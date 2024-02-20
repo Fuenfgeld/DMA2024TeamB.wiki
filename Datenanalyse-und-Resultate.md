@@ -29,17 +29,17 @@ Auf Basis des vor der Analyse aufgestellten [Statistischen Analyse Plans](https:
 |                           | 1                  |        1 (9.1)                                |
 |                           | 2                  |        2 (18.2)                                |
 |                           | 3 oder mehr         |       0 (0)                                 |
-|HER2 positive              |       |                                         |
-|HR positive                |       |                                         |
-|Tumor Stage                |  1     |                                         |
-|                           |  2     |                                         |
-|                           |  3     |                                         |
+|HER2 positive              |       |                1 (20)                         |
+|HR positive                |       |                2 (40)                         |
+|Tumor Stage                |  1     |              0 (0)                           |
+|                           |  2     |               2 (40)                          |
+|                           |  3     |               3 (60)                          |
 |                           |  Fehlend     |                                         |
-|Nodal Status               |  N0     |                                         |
-|                           |  N1     |                                         |
-|                           |  N2     |                                         |
-|                           |  N3     |                                         |
-|                           |  Fehlend     |                                         |
+|Nodal Status               |  N0     |             1 (20)                            |
+|                           |  N1     |              1 (20)                           |
+|                           |  N2     |              0 (0)                           |
+|                           |  N3     |              2 (40)                           |
+|                           |  Fehlend     |         1 (20)                                |
 | Chemotherapie erhalten    | Ja                 |                                         |
 |                           | Nein               |                                         |
 | Andere Krebstherapie erhalten | Ja              |                                         |
