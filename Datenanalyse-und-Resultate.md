@@ -65,20 +65,21 @@ Auf Basis des vor der Analyse aufgestellten [Statistischen Analyse Plans](https:
 |                           | 1                  |              0 (0)                |           1 (9.1)                |
 |                           | 2                  |             0 (0)                 |           2 (18.2)                 |
 |                           | 3 oder mehr         |            0 (0)                  |          0 (0)                  |
-|HER2 positive              |       |                                         |
-|HR positive                |       |                                         |
-|Tumor Stage                |  1     |                                         |
-|                           |  2     |                                         |
-|                           |  3     |                                         |
-|                           |  Fehlend     |                                         |
-|Nodal Status               |  N0     |                                         |
-|                           |  N1     |                                         |
-|                           |  N2     |                                         |
-|                           |  N3     |                                         |
-| Chemotherapie erhalten    | Ja                 |                             |                             |
-|                           | Nein               |                             |                             |
-| Andere Krebstherapie erhalten | Ja              |                             |                             |
-|                           | Nein               |                             |                             |
+|HER2 positive              |       |                     1 (9.1)                    | 10 (90.9)
+|HR positive                |       |                    1 (9.1)                     | 10 (90.9)
+|Tumor Stage                |  1     |             0 (0)                           | 0 (0)
+|                           |  2     |              1 (9.1)                           | 1 (9.1)
+|                           |  3     |               6 (54.5)                         | 2 (18.2)
+|                           |  Fehlend     |         1 (9.1)                                | 0 (0)
+|Nodal Status               |  N0     |               0 (0)                        | 1 (9.1)
+|                           |  N1     |                  5 (45.5)                       | 1 (9.1)
+|                           |  N2     |               0 (0)                          | 0 (0)
+|                           |  N3     |              1 (9.1)                           | 1 (9.1)
+|                           |  Fehlend     |             2 (18.2)                            | 0 (0)
+| Chemotherapie erhalten    | Ja                 |        2 (18.2)                     |      2 (18.2)                       |
+|                           | Nein               |        3 (27.3)                     |          1 (9.1)                  |
+| Andere Krebstherapie erhalten | Ja              |        3 (27.3)                     |       1 (9.1)                      |
+|                           | Nein               |           2 (18.2)                  |       2 (18.2)                      |
 | Sonstige Medikation       | Ja                 |        0 (0)                    |                 0 (0)            |
 |                           | Nein               |       11 (100)                      |          11 (100)                   |
 
