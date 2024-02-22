@@ -3,8 +3,8 @@
 |          | Übersicht |
 | ---      | ---       |
 | Projektname  | DMA2024TeamB | 
-| Projekttitel | **PRECISE-BC**: Probing QALY Changes in Breast Cancer Patients with and without Comorbidities |
-| Projektbeschreibung | Retrospektive Studie, die sich der umfassenden Analyse der Auswirkungen von Brustkrebs auf die Lebensqualität (QALY) widmet, unter Nutzung eines synthetisch hergestellten Datensatz. -> [Projektoutline und Studienziele](https://github.com/Fuenfgeld/DMA2024TeamB/wiki/Projektoutline-und-Studienziele)|
+| Projekttitel | **PRECISE-BC**: Probing Quality of Life Changes in Breast Cancer Patients with and without Comorbidities |
+| Projektbeschreibung | Retrospektive Studie, die sich der umfassenden Analyse der Auswirkungen von Brustkrebs auf die Lebensqualität (QoL) widmet, unter Nutzung eines synthetisch hergestellten Datensatz. -> [Projektoutline und Studienziele](https://github.com/Fuenfgeld/DMA2024TeamB/wiki/Projektoutline-und-Studienziele)|
 | Projektlaufzeit | 15.01.2024 / 22.02.2024 |
 | Projektrahmen | Projektarbeit im Modul Datenmanagement und Archivierung im Umfeld der Forschung [(BIDS-Masterstudiengang, Hochschule Mannheim)](https://www.master-bids.hs-mannheim.de/) |
 | Finanzierung | Eigenfinanzierung | 
